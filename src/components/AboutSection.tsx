@@ -171,7 +171,7 @@ const AboutSection = () => {
               </div>
             </div>
 
-            <motion.div variants={itemVariants}>
+            <motion.div variants={itemVariants} className="flex flex-wrap items-center gap-4">
               <Link to="/about-us" className="group relative inline-flex items-center gap-3 px-8 py-4 bg-slate-900 text-white rounded-full overflow-hidden shadow-xl shadow-slate-900/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-orange-500/25">
                 <span className="absolute inset-0 bg-gradient-to-r from-orange-500 to-pink-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300 ease-out"></span>
                 <span className="relative z-10 flex items-center gap-2 text-sm font-bold tracking-[0.1em] uppercase">
@@ -179,6 +179,15 @@ const AboutSection = () => {
                   <span className="ml-1 transform group-hover:translate-x-1 transition-transform duration-300">→</span>
                 </span>
               </Link>
+              <a
+                href="/company-profile.html?print=1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-7 py-4 bg-white text-slate-900 border border-slate-300 rounded-full text-sm font-bold tracking-[0.08em] uppercase shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-slate-900 hover:shadow-md"
+              >
+                Company Profile
+                <span className="text-base leading-none">↓</span>
+              </a>
             </motion.div>
           </motion.div>
 

@@ -2759,7 +2759,7 @@
       const sheets = Array.from(document.querySelectorAll('.sheet'));
       const total = sheets.length;
       let current = 1;
-      let viewAll = false;
+      let viewAll = true;
 
       const counter = document.getElementById('page-counter');
       const btnPrev = document.getElementById('btn-prev');
@@ -2827,6 +2827,14 @@
       });
 
       render();
+
+      if (new URLSearchParams(window.location.search).get('print') === '1') {
+        viewAll = true;
+        render();
+        window.addEventListener('load', () => {
+          setTimeout(() => window.print(), 350);
+        });
+      }
     })();
   </script>
 </body>

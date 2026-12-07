@@ -14,7 +14,7 @@ const BROCHURE_HTML = "<!-- ==================== COVER PAGE 00 =================
 
 export default function CompanyProfile() {
   const [currentSlide, setCurrentSlide] = useState(1);
-  const [viewAll, setViewAll] = useState(false);
+  const [viewAll, setViewAll] = useState(true);
   const totalSlides = 13;
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -52,6 +52,16 @@ export default function CompanyProfile() {
       window.removeEventListener("beforeprint", handleBeforePrint);
       window.removeEventListener("afterprint", handleAfterPrint);
     };
+  }, []);
+
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("print") === "1") {
+      setViewAll(true);
+      const timer = setTimeout(() => {
+        window.print();
+      }, 450);
+      return () => clearTimeout(timer);
+    }
   }, []);
 
   const handlePrint = () => {
