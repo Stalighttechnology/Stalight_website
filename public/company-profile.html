@@ -1,58 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>STALIGHT TECHNOLOGIES PVT. LTD. - Corporate Company Profile</title>
-  <link rel="icon" type="image/png" href="profile_assets/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STALIGHT TECHNOLOGIES PVT. LTD. — Company Profile Brochure</title>
+  <link rel="icon" type="image/png" href="profile_assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <style>
-    /* -------------------------------------------------------------
-       A4 LANDSCAPE SPECIFICATION (297mm x 210mm | Ratio 1.414)
-       STALIGHT CORPORATE LIGHT THEME WITH EXECUTIVE POLISH
-       Identity: Navy (#0F172A), Magenta (#EC4899), Purple (#8B5CF6), Blue (#2563EB)
-    ------------------------------------------------------------- */
+    /* -----------------------------------------------------------------
+       STALIGHT TECHNOLOGIES — CORPORATE BROCHURE SPECIFICATION
+       A4 LANDSCAPE (1414px x 1000px | Ratio 1.414)
+       Palette: Deep Navy (#0F172A), Magenta (#EC4899), Violet (#8B5CF6), Blue (#2563EB)
+    ----------------------------------------------------------------- */
     :root {
-      --bg-canvas: #E2E8F0;
-      --page-bg: #FFFFFF;
-      --page-card-bg: #F8FAFC;
-      --page-border: #E2E8F0;
-      
-      --navy-950: #070B14;
+      --bg-canvas: #DCE3EC;
+      --page-bg: #F8FAFC;
+      --surface-white: #FFFFFF;
+
+      --navy-950: #060B18;
       --navy-900: #0F172A;
       --navy-800: #1E293B;
       --navy-700: #334155;
-      
-      --magenta-700: #BE123C;
-      --magenta-600: #D91656;
+      --slate-600: #475569;
+      --slate-500: #64748B;
+
+      --magenta-600: #DB2777;
       --magenta-500: #EC4899;
-      --magenta-100: #FCE7F3;
-      --magenta-50:  #FDF2F8;
-      
-      --purple-700: #6D28D9;
-      --purple-600: #7C3AED;
-      --purple-500: #8B5CF6;
-      --purple-100: #EDE9FE;
-      --purple-50:  #F5F3FF;
-      
-      --blue-700: #1D4ED8;
+      --violet-600: #7C3AED;
+      --violet-500: #8B5CF6;
       --blue-600: #2563EB;
       --blue-500: #3B82F6;
-      --blue-100: #DBEAFE;
-      --blue-50:  #EFF6FF;
 
-      --grad-primary: linear-gradient(135deg, #EC4899 0%, #8B5CF6 52%, #2563EB 100%);
-      --grad-navy: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-      
-      --text-main: #0F172A;
-      --text-body: #1E293B;
-      --text-muted: #64748B;
-      --text-light: #F8FAFC;
+      --grad-brand: linear-gradient(135deg, #EC4899 0%, #8B5CF6 52%, #2563EB 100%);
+      --grad-ribbon: linear-gradient(180deg, #EC4899 0%, #7C3AED 100%);
 
-      --font-heading: 'Montserrat', sans-serif;
-      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-heading: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'Space Grotesk', monospace;
 
       --page-width: 1414px;
@@ -64,20 +49,21 @@
       margin: 0;
       padding: 0;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
       background: var(--bg-canvas);
-      color: var(--text-main);
+      color: var(--navy-900);
       font-family: var(--font-body);
-      font-size: 14px;
-      line-height: 1.5;
+      font-size: 15px;
+      line-height: 1.6;
       overflow-x: hidden;
     }
 
-    /* -------------------------------------------------------------
-       SLIDE PRESENTATION TOOLBAR (PLACED AT BOTTOM - NEVER COVERS HEADER)
-    ------------------------------------------------------------- */
+    /* -----------------------------------------------------------------
+       FLOATING PRESENTATION TOOLBAR (BOTTOM CENTER)
+    ----------------------------------------------------------------- */
     .deck-toolbar {
       position: fixed;
       bottom: 20px;
@@ -86,58 +72,47 @@
       z-index: 99999;
       display: flex;
       align-items: center;
-      gap: 12px;
-      padding: 9px 22px;
+      gap: 10px;
+      padding: 8px 18px;
       background: rgba(15, 23, 42, 0.94);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(236, 72, 153, 0.4);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(236, 72, 153, 0.35);
       border-radius: 999px;
-      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 14px 36px rgba(6, 11, 24, 0.45);
       color: #FFFFFF;
-      transition: opacity 0.3s ease;
-    }
-
-    .deck-toolbar:hover {
-      opacity: 1;
     }
 
     .deck-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 7px 15px;
+      gap: 7px;
+      padding: 7px 14px;
       background: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF;
+      color: #F8FAFC;
       border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.2s ease;
       text-decoration: none;
       font-family: var(--font-body);
+      transition: all 0.2s ease;
+    }
+
+    .deck-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-1px);
+    }
+
+    .deck-btn.primary {
+      background: var(--grad-brand);
+      border: none;
+      box-shadow: 0 4px 16px rgba(236, 72, 153, 0.35);
     }
 
     .deck-btn svg {
       width: 15px;
       height: 15px;
-      stroke-width: 2.5;
-    }
-
-    .deck-btn:hover {
-      background: rgba(255, 255, 255, 0.18);
-      border-color: rgba(255, 255, 255, 0.35);
-      transform: translateY(-1px);
-    }
-
-    .deck-btn.primary {
-      background: var(--grad-primary);
-      border: none;
-      box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
-    }
-
-    .deck-btn.primary:hover {
-      box-shadow: 0 6px 20px rgba(236, 72, 153, 0.6);
     }
 
     .page-counter {
@@ -146,1393 +121,1487 @@
       font-weight: 700;
       color: #F8FAFC;
       padding: 0 10px;
-      letter-spacing: 0.5px;
       white-space: nowrap;
     }
 
-    /* -------------------------------------------------------------
-       SLIDE SHEETS & A4 LANDSCAPE DIMENSIONS
-    ------------------------------------------------------------- */
+    /* -----------------------------------------------------------------
+       BROCHURE DECK CONTAINER & SHEET
+    ----------------------------------------------------------------- */
     .deck-container {
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 32px;
-      padding: 32px 0 120px 0;
+      padding: 28px 0 110px 0;
     }
 
     .sheet {
       width: var(--page-width);
       height: var(--page-height);
-      background: var(--page-bg);
-      border: 1px solid var(--page-border);
-      border-radius: 4px;
-      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.12);
+      background: #F6F8FB;
       position: relative;
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16);
       page-break-after: always;
-      padding: 0;
-    }
-
-    /* -------------------------------------------------------------
-       UNIVERSAL HEADER & FOOTER
-    ------------------------------------------------------------- */
-    .sheet-header {
-      height: 85px;
-      padding: 0 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #F1F5F9;
-      background: #FFFFFF;
       flex-shrink: 0;
-      position: relative;
-      z-index: 10;
     }
 
-    .header-left {
-      display: flex;
-      align-items: center;
-      gap: 16px;
+    /* Subtle sweeping contour lines & architectural corner planes on all light pages */
+    .sheet.light-page {
+      background: #F8FAFC;
     }
 
-    .accent-bars {
-      display: flex;
-      gap: 4px;
-      align-items: stretch;
-      height: 32px;
+    .sheet.light-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1414 1000' preserveAspectRatio='none'%3E%3Cpolygon points='1180,0 1414,0 1414,240 1320,240' fill='%23E2E8F0' fill-opacity='0.28'/%3E%3Cpolygon points='1280,0 1414,0 1414,150' fill='%23CBD5E1' fill-opacity='0.22'/%3E%3Cpolygon points='0,760 120,860 0,1000' fill='%23E2E8F0' fill-opacity='0.24'/%3E%3Cg fill='none' stroke='%2394A3B8' stroke-opacity='0.18' stroke-width='1.1'%3E%3Cpath d='M860,-20 C1020,120 1220,180 1440,290'/%3E%3Cpath d='M890,-20 C1050,115 1240,170 1440,272'/%3E%3Cpath d='M920,-20 C1080,110 1260,160 1440,254'/%3E%3Cpath d='M950,-20 C1110,105 1280,150 1440,236'/%3E%3Cpath d='M980,-20 C1140,100 1300,140 1440,218'/%3E%3Cpath d='M720,1020 C940,940 1160,840 1440,920'/%3E%3Cpath d='M750,1020 C970,950 1180,855 1440,938'/%3E%3Cpath d='M780,1020 C1000,960 1200,870 1440,956'/%3E%3Cpath d='M810,1020 C1030,970 1220,885 1440,974'/%3E%3Cpath d='M840,1020 C1060,980 1240,900 1440,992'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 0;
     }
 
-    .accent-bar {
-      width: 7px;
-      border-radius: 4px;
-      background: var(--grad-primary);
-    }
-
-    .accent-bar.short {
-      width: 7px;
-      border-radius: 4px;
-      background: #EC4899;
-    }
-
-    .header-title {
-      font-family: var(--font-heading);
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.3px;
-      text-transform: uppercase;
-      color: var(--navy-900);
-      margin: 0;
-    }
-
-    .header-title span.grad {
-      background: var(--grad-primary);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      display: inline-block;
-    }
-
-    .header-logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .header-logo img {
-      height: 36px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .header-logo-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .header-logo-name {
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--navy-900);
-      letter-spacing: 0.5px;
-    }
-
-    .header-logo-sub {
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      color: var(--magenta-600);
-      text-transform: uppercase;
-    }
-
-    /* Main Page Content Body */
-    .sheet-content {
-      flex: 1;
-      padding: 24px 48px;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      position: relative;
-    }
-
-    /* Universal Footer */
-    .sheet-footer {
-      height: 52px;
-      padding: 0 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-top: 1px solid #F1F5F9;
-      background: #FFFFFF;
-      font-size: 12px;
-      color: var(--text-muted);
-      flex-shrink: 0;
-      position: relative;
-      z-index: 10;
-    }
-
-    .footer-left {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .footer-confidential {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 700;
-      color: var(--navy-700);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .footer-center {
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    .footer-right {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      font-family: var(--font-mono);
-      font-weight: 700;
-      color: var(--navy-900);
-    }
-
-    .footer-page-pill {
-      background: var(--navy-900);
-      color: #FFFFFF;
-      padding: 3px 12px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-
-    /* -------------------------------------------------------------
-       PAGE 1: COVER SLIDE (HERO PRESENTATION DECK)
-    ------------------------------------------------------------- */
-    .cover-sheet {
-      background: #FFFFFF;
-      background-image: 
-        radial-gradient(circle at 95% 5%, rgba(147, 51, 234, 0.04) 0%, transparent 40%),
-        radial-gradient(circle at 5% 95%, rgba(37, 99, 235, 0.04) 0%, transparent 40%),
-        linear-gradient(to right, rgba(226, 232, 240, 0.35) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(226, 232, 240, 0.35) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
-      color: var(--text-main);
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      padding: 0;
-    }
-
-    .cover-deck-body {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 40px 48px 20px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .cover-badge {
-      background: rgba(139, 92, 246, 0.08);
-      border: 1px solid rgba(139, 92, 246, 0.2);
-      padding: 8px 24px;
-      border-radius: 30px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #7c3aed;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .cover-badge .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #e11d48 0%, #9333ea 50%, #2563eb 100%);
-      display: inline-block;
-    }
-
-    .cover-logo-wrap {
-      margin-bottom: 20px;
-    }
-
-    .cover-logo-wrap img {
-      height: 110px;
-      width: auto;
-      object-fit: contain;
-    }
-
-    .cover-title {
-      font-family: var(--font-heading);
-      font-size: 50px;
-      font-weight: 800;
-      color: #0F172A;
-      letter-spacing: -1.5px;
-      margin-bottom: 8px;
-      line-height: 1.1;
-    }
-
-    .cover-title .grad-text {
-      background: linear-gradient(135deg, #e11d48 0%, #9333ea 50%, #2563eb 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      display: inline-block;
-    }
-
-    .cover-sub {
-      font-size: 21px;
-      font-weight: 600;
-      color: #475569;
-      margin-bottom: 6px;
-      letter-spacing: -0.3px;
-    }
-
-    .cover-quote {
-      font-size: 15px;
-      color: #64748b;
-      font-style: italic;
-      margin-bottom: 34px;
-    }
-
-    .cover-pills-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      max-width: 980px;
-      margin-bottom: 34px;
-    }
-
-    .cover-pill {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 30px;
-      padding: 10px 22px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #1e293b;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    /* -----------------------------------------------------------------
+       SIGNATURE BROCHURE EDGE ELEMENTS (VERTICAL MARK + ANGLED RIBBON)
+    ----------------------------------------------------------------- */
+    .edge-brand {
+      position: absolute;
+      top: 42px;
+      left: 38px;
+      z-index: 20;
       display: flex;
       align-items: center;
       gap: 8px;
-      transition: all 0.2s ease;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      user-select: none;
     }
 
-    .cover-pill:hover {
-      border-color: #cbd5e1;
-      transform: translateY(-1px);
+    .edge-brand img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      transform: rotate(90deg);
     }
 
-    .cover-contact-row {
-      display: flex;
-      gap: 24px;
-      font-size: 12.5px;
-      color: #64748b;
-      font-weight: 500;
-    }
-
-    .cover-footer {
-      margin-top: auto;
-      padding: 18px 54px;
-      border-top: 1px solid rgba(226, 232, 240, 0.8);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 11px;
-      color: #64748b;
-      font-weight: 500;
-      background: #FFFFFF;
-    }
-
-    .cover-footer .footer-left {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .cover-footer .footer-right {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-family: var(--font-mono);
-      font-weight: 600;
-    }
-
-    .cover-footer .slide-number-badge {
-      background: #f1f5f9;
-      color: #475569;
-      padding: 3px 9px;
-      border-radius: 12px;
-      font-size: 10.5px;
-    }
-
-    .cover-footer .sep {
-      color: #cbd5e1;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 2: ABOUT STALIGHT (ZERO BLANK SPACE)
-    ------------------------------------------------------------- */
-    .about-lead-box {
-      background: linear-gradient(135deg, rgba(236,72,153,0.06) 0%, rgba(139,92,246,0.06) 100%);
-      border: 1px solid rgba(236,72,153,0.2);
-      border-left: 5px solid #EC4899;
-      border-radius: 10px;
-      padding: 18px 24px;
-      font-size: 15.5px;
-      line-height: 1.65;
-      color: var(--navy-800);
-      margin-bottom: 22px;
-    }
-
-    .about-lead-box strong {
-      color: var(--navy-900);
-      font-weight: 700;
-    }
-
-    .about-main-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      flex: 1;
-    }
-
-    .about-col-card {
-      background: #FFFFFF;
-      border: 1px solid var(--page-border);
-      border-radius: 12px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
-    }
-
-    .about-col-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+    .edge-brand-text {
       font-family: var(--font-heading);
-      font-size: 16.5px;
+      font-size: 19px;
       font-weight: 800;
-      color: var(--navy-900);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding-bottom: 12px;
-      border-bottom: 2px solid #F1F5F9;
-    }
-
-    .about-item-card {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-radius: 8px;
-      padding: 14px 18px;
-      display: flex;
-      gap: 14px;
-    }
-
-    .about-item-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-weight: 800;
-      font-size: 17px;
-      color: #FFFFFF;
-      background: var(--grad-primary);
-    }
-
-    .about-item-content h4 {
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--navy-900);
-      margin-bottom: 4px;
-    }
-
-    .about-item-content p {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--navy-800);
-    }
-
-    .about-bottom-stats {
-      margin-top: 20px;
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .about-stat-box {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-radius: 8px;
-      padding: 12px 16px;
-      text-align: center;
-    }
-
-    .about-stat-num {
-      font-family: var(--font-mono);
-      font-size: 26px;
-      font-weight: 800;
-      color: var(--magenta-600);
-      line-height: 1.1;
-    }
-
-    .about-stat-label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--navy-800);
-      text-transform: uppercase;
       letter-spacing: 0.4px;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 3: OUR CORE SERVICES (FULL-HEIGHT 4 PREMIER CARDS - ZERO BLANK SPACE)
-    ------------------------------------------------------------- */
-    .services-lead-box {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-left: 5px solid #2563EB;
-      border-radius: 10px;
-      padding: 12px 20px;
-      font-size: 14.5px;
-      line-height: 1.55;
-      color: var(--navy-800);
-      margin-bottom: 16px;
-      flex-shrink: 0;
-    }
-
-    .services-lead-box strong {
       color: var(--navy-900);
     }
 
-    .services-premier-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      flex: 1;
-      align-items: stretch;
+    .sheet.dark-page .edge-brand-text {
+      color: #FFFFFF;
     }
 
-    .service-premier-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
+    .page-ribbon {
+      position: absolute;
+      bottom: 0;
+      left: 56px;
+      width: 44px;
+      height: 64px;
+      background: var(--grad-ribbon);
+      clip-path: polygon(0 16%, 100% 0%, 100% 100%, 0% 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 14px;
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-size: 17px;
+      font-weight: 800;
+      z-index: 20;
+      box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
+    }
+
+    /* -----------------------------------------------------------------
+       EDITORIAL PAGE TYPOGRAPHY & LAYOUT HELPERS
+    ----------------------------------------------------------------- */
+    .brochure-inner {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      padding: 96px 110px 84px 156px;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-      overflow: hidden;
-      justify-content: space-between;
     }
 
-    .service-premier-media {
-      height: 220px;
-      width: 100%;
-      position: relative;
-      background: #0F172A;
-      overflow: hidden;
-      flex-shrink: 0;
+    .brochure-eyebrow {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 18px;
+      letter-spacing: -0.3px;
     }
 
-    .service-premier-media img {
+    .brochure-eyebrow span.dot {
+      color: var(--magenta-500);
+    }
+
+    .brochure-title {
+      font-family: var(--font-heading);
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      color: var(--navy-900);
+      margin-bottom: 24px;
+    }
+
+    .brochure-title span.dot {
+      color: var(--magenta-500);
+    }
+
+    .brochure-title span.grad {
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brochure-lead {
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--slate-600);
+      max-width: 860px;
+      margin-bottom: 36px;
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 00: FRONT COVER (MATCHING REFERENCE + STALIGHT THEME)
+    ----------------------------------------------------------------- */
+    .sheet.cover-page-0 {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 62%, #F1F5F9 100%);
+      color: var(--navy-900);
+    }
+
+    .cover0-bg-image {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 68%;
+      height: 76%;
+      z-index: 1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .cover0-bg-image img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center bottom;
       display: block;
     }
 
-    .service-floating-icon {
-      position: relative;
-      margin-top: -24px;
-      margin-left: 16px;
-      width: 46px;
-      height: 46px;
-      border-radius: 10px;
-      background: #FFFFFF;
-      border: 2px solid #E2E8F0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      color: #EC4899;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    .cover0-waves-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
       z-index: 2;
-      flex-shrink: 0;
+      pointer-events: none;
     }
 
-    .service-premier-body {
-      padding: 10px 18px 18px 18px;
+    .cover0-shell {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      padding: 64px 84px 56px 84px;
       display: flex;
       flex-direction: column;
-      flex: 1;
       justify-content: space-between;
     }
 
-    .service-premier-title {
-      font-family: var(--font-heading);
-      font-size: 18.5px;
-      font-weight: 800;
-      color: var(--navy-900);
-      margin-bottom: 6px;
+    .cover0-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
-    .service-premier-desc {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--text-body);
-      margin-bottom: 12px;
+    .cover0-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
     }
 
-    .service-premier-bullets {
-      list-style: none;
+    .cover0-brand img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .cover0-brand-words {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      line-height: 1.15;
+    }
+
+    .cover0-brand-name {
+      font-family: var(--font-heading);
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: var(--navy-900);
+    }
+
+    .cover0-brand-sub {
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.8px;
+      text-transform: uppercase;
+      color: var(--slate-600);
+      margin-top: 3px;
+    }
+
+    .cover0-label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--navy-800);
+    }
+
+    .cover0-label-line {
+      width: 40px;
+      height: 2px;
+      background: var(--grad-brand);
+      border-radius: 999px;
+    }
+
+    .cover0-hero {
+      max-width: 650px;
+      margin-top: -28px;
+    }
+
+    .cover0-title {
+      font-family: var(--font-heading);
+      font-size: 74px;
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -2px;
+      color: var(--navy-900);
+      margin-bottom: 24px;
+    }
+
+    .cover0-accent-bar {
+      width: 66px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--grad-brand);
+      margin-bottom: 24px;
+    }
+
+    .cover0-subtitle {
+      font-size: 20px;
+      line-height: 1.55;
+      color: var(--slate-600);
+      max-width: 560px;
+      font-weight: 400;
+    }
+
+    .cover0-bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .cover0-location {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding-left: 16px;
+      border-left: 2.5px solid var(--magenta-500);
+    }
+
+    .cover0-location strong {
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .cover0-location span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--slate-500);
+    }
+
+    .cover0-site {
+      font-family: var(--font-body);
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 01: ABOUT STALIGHT & CORPORATE LEGAL INFORMATION
+    ----------------------------------------------------------------- */
+    .about-split-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+      align-items: stretch;
+      margin-top: 8px;
+    }
+
+    .about-card-panel {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 32px 30px;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 22px;
+    }
+
+    .about-card-panel.dark {
+      background: #0F172A;
+      border-color: #0F172A;
+      color: #FFFFFF;
+    }
+
+    .about-panel-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--magenta-600);
+      margin-bottom: 10px;
+    }
+
+    .about-card-panel.dark .about-panel-kicker {
+      color: #F472B6;
+    }
+
+    .about-panel-heading {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy-900);
       margin-bottom: 14px;
-      padding-top: 10px;
+      line-height: 1.25;
+    }
+
+    .about-card-panel.dark .about-panel-heading {
+      color: #FFFFFF;
+    }
+
+    .about-panel-copy {
+      font-size: 15px;
+      line-height: 1.68;
+      color: var(--slate-600);
+    }
+
+    .about-pillars-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      padding-top: 18px;
       border-top: 1px solid #F1F5F9;
     }
 
-    .service-premier-bullets li {
-      font-size: 12.8px;
-      color: var(--navy-900);
-      font-weight: 500;
-      display: flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .service-premier-bullets li::before {
-      content: '\2713';
-      color: #10B981;
-      font-weight: 800;
-      font-size: 14px;
-    }
-
-    .service-kpi-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #FDF2F8;
-      border: 1px solid #FCE7F3;
-      color: var(--magenta-700);
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: 11.5px;
-      font-weight: 700;
-      font-family: var(--font-mono);
-      margin-bottom: 12px;
-    }
-
-    .service-tech-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-    }
-
-    .tech-pill {
-      background: #F1F5F9;
-      color: var(--navy-800);
-      padding: 4px 8px;
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 600;
-      font-family: var(--font-mono);
-    }
-
-    .services-bottom-ribbon {
-      margin-top: 14px;
-      background: #0F172A;
-      color: #FFFFFF;
-      border-radius: 8px;
-      padding: 11px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12.5px;
-      flex-shrink: 0;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 4: STALIGHT CAMPUS ERP (TIGHT SNUG CARDS - ZERO BLANK SPACE)
-    ------------------------------------------------------------- */
-    .campus-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      grid-template-rows: repeat(2, 1fr);
-      gap: 14px;
-      flex: 1;
-    }
-
-    .campus-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 10px;
-      padding: 12px 14px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-      justify-content: space-between;
-      overflow: hidden;
-    }
-
-    .campus-card-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 4px;
-      flex-shrink: 0;
-    }
-
-    .campus-icon-wrap {
-      width: 28px;
-      height: 28px;
-      border-radius: 6px;
-      background: var(--grad-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #FFFFFF;
-      font-size: 13px;
-      flex-shrink: 0;
-    }
-
-    .campus-card-title-group {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-
-    .campus-card-title {
-      font-family: var(--font-heading);
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--navy-900);
-      text-transform: uppercase;
-      letter-spacing: 0.2px;
-      line-height: 1.15;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .campus-card-caption {
-      font-size: 10px;
-      font-weight: 700;
-      color: var(--magenta-600);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .campus-image-container {
-      height: 170px;
-      width: 100%;
+    .about-pillar-mini {
       background: #F8FAFC;
       border: 1px solid #E2E8F0;
-      border-radius: 8px;
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+
+    .about-pillar-mini strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 3px;
+    }
+
+    .about-pillar-mini span {
+      font-size: 12.2px;
+      line-height: 1.45;
+      color: var(--slate-600);
+    }
+
+    .legal-registry-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .legal-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .legal-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .legal-row small {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      color: rgba(241, 245, 249, 0.6);
+    }
+
+    .legal-row span {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.45;
+    }
+
+    .legal-row span.mono {
+      font-family: var(--font-mono);
+      letter-spacing: 0.4px;
+    }
+
+    .legal-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .legal-two-col .legal-row {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 02: CORE VALUES DIAMOND INFOGRAPHIC
+    ----------------------------------------------------------------- */
+    .diamonds-stage {
+      flex: 1;
+      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
-      padding: 6px;
-      margin: 4px 0;
+      margin-top: -10px;
+    }
+
+    .diamond-cluster {
+      position: relative;
+      width: 1040px;
+      height: 540px;
+    }
+
+    .diamond-tile {
+      position: absolute;
+      width: 248px;
+      height: 248px;
+      transform: rotate(45deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14);
+    }
+
+    .diamond-tile.d1 { left: 48px;  top: 52px;  background: #0F172A; }
+    .diamond-tile.d2 { left: 228px; top: 232px; background: #BE185D; }
+    .diamond-tile.d3 { left: 408px; top: 52px;  background: #1E3A8A; }
+    .diamond-tile.d4 { left: 588px; top: 232px; background: #6D28D9; }
+    .diamond-tile.d5 { left: 768px; top: 52px;  background: #2563EB; }
+
+    .diamond-mini {
+      position: absolute;
+      transform: rotate(45deg);
+      background: #CBD5E1;
+      opacity: 0.72;
+    }
+    .diamond-mini.m1 { left: 320px; top: 68px;  width: 48px; height: 48px; }
+    .diamond-mini.m2 { left: 280px; top: 54px;  width: 22px; height: 22px; opacity: 0.45; }
+    .diamond-mini.m3 { left: 382px; top: 54px;  width: 22px; height: 22px; opacity: 0.45; }
+    .diamond-mini.m4 { left: 680px; top: 68px;  width: 48px; height: 48px; }
+    .diamond-mini.m5 { left: 640px; top: 54px;  width: 22px; height: 22px; opacity: 0.45; }
+    .diamond-mini.m6 { left: 742px; top: 54px;  width: 22px; height: 22px; opacity: 0.45; }
+    .diamond-mini.m7 { left: 500px; top: 410px; width: 48px; height: 48px; }
+    .diamond-mini.m8 { left: 460px; top: 446px; width: 22px; height: 22px; opacity: 0.45; }
+    .diamond-mini.m9 { left: 562px; top: 446px; width: 22px; height: 22px; opacity: 0.45; }
+
+    .diamond-content {
+      transform: rotate(-45deg);
+      text-align: center;
+      color: #FFFFFF;
+      width: 220px;
+      padding: 10px;
+    }
+
+    .diamond-kicker {
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .diamond-kicker span.tag {
+      background: #FFFFFF;
+      color: var(--navy-900);
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 3px;
+      margin: 0 2px;
+    }
+
+    .diamond-main {
+      font-family: var(--font-heading);
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 03: SCALE & IMPACT CHARTS (DONUT + BAR CHART)
+    ----------------------------------------------------------------- */
+    .charts-split {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+      gap: 48px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .charts-divider {
+      width: 1px;
+      height: 520px;
+      background: #CBD5E1;
+    }
+
+    .chart-panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .chart-heading {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--slate-600);
+      margin-bottom: 28px;
+      line-height: 1.35;
+    }
+
+    .bar-chart-box {
+      width: 460px;
+      height: 390px;
+      border-left: 3px solid var(--slate-600);
+      border-bottom: 3px solid var(--slate-600);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-around;
+      padding: 0 28px;
+    }
+
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 84px;
+    }
+
+    .bar-val {
+      font-family: var(--font-heading);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .bar-fill {
+      width: 68px;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .bar-fill span {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      color: #FFFFFF;
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      white-space: nowrap;
+    }
+
+    .bar-fill.b1 { height: 220px; background: var(--magenta-500); }
+    .bar-fill.b2 { height: 300px; background: var(--navy-900); }
+    .bar-fill.b3 { height: 265px; background: var(--violet-600); }
+    .bar-fill.b4 { height: 195px; background: var(--blue-600); }
+
+    /* -----------------------------------------------------------------
+       PAGE 04: OUR EXPERTISE (OPEN BROCHURE MEDALLIONS)
+    ----------------------------------------------------------------- */
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 34px 48px;
+      margin-top: 16px;
+      flex: 1;
+      align-content: center;
+    }
+
+    .expertise-item {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .expertise-medallion {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.085);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
     }
 
-    .campus-image-container img {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: auto;
-      object-fit: contain;
+    .expertise-medallion svg {
+      width: 44px;
+      height: 44px;
+    }
+
+    .expertise-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .expertise-label {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--navy-800);
+      line-height: 1.3;
+    }
+
+    .medallion-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+    }
+
+    .index-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+
+    .medallion-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .medallion-label {
+      font-family: var(--font-heading);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.25;
+    }
+
+    .medallion-sub {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--slate-500);
+      line-height: 1.35;
+    }
+
+    /* -----------------------------------------------------------------
+       SPOTLIGHT SPREADS (STEPPED POLYGON IMAGE + EDITORIAL TEXT)
+    ----------------------------------------------------------------- */
+    .spotlight-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.02fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .spotlight-grid.reverse {
+      grid-template-columns: 1fr 1.02fr;
+    }
+
+    .stepped-frame {
+      width: 100%;
+      height: 520px;
+      background: #FFFFFF;
+      padding: 12px;
+      border-radius: 18px;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 22px 48px rgba(15, 23, 42, 0.10);
+      position: relative;
+    }
+
+    .stepped-clip,
+    .stepped-clip.mirror {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #F1F5F9;
+      position: relative;
+    }
+
+    .stepped-clip img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
       display: block;
     }
 
-    .campus-card-bullets {
+    .stepped-collage {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 6px;
+      background: #0F172A;
+    }
+
+    .stepped-collage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .editorial-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .editorial-body {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      font-size: 17px;
+      line-height: 1.72;
+      color: var(--slate-600);
+    }
+
+    .editorial-body strong {
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+
+    .editorial-points {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 10px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid #E2E8F0;
     }
 
-    .campus-card-bullets li {
-      font-size: 12.5px;
-      line-height: 1.35;
-      color: var(--navy-900);
-      font-weight: 600;
+    .editorial-points li {
       position: relative;
-      padding-left: 13px;
+      padding-left: 18px;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--navy-900);
+      line-height: 1.45;
     }
 
-    .campus-card-bullets li::before {
-      content: '\2022';
-      color: var(--magenta-600);
+    .editorial-points li::before {
+      content: "";
       position: absolute;
       left: 0;
-      font-weight: 900;
-      font-size: 15px;
-      line-height: 1.1;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--navy-900);
     }
 
-    .campus-compliance-bar {
-      margin-top: 12px;
-      background: #F8FAFC;
-      border: 1px solid #CBD5E1;
-      border-radius: 10px;
-      padding: 9px 24px;
+    /* -----------------------------------------------------------------
+       PAGE 05: SOFTWARE ENGINEERING (STRUCTURED ARCHITECTURAL THEME)
+    ----------------------------------------------------------------- */
+    .se-top-split {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      align-items: center;
-      flex-shrink: 0;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid #E2E8F0;
+      margin-bottom: 28px;
     }
 
-    .compliance-badge {
-      display: flex;
-      align-items: center;
-      gap: 12px;
+    .se-top-split .brochure-title {
+      margin-bottom: 0;
     }
 
-    .compliance-badge img {
-      height: 38px;
-      width: 38px;
-      object-fit: contain;
-      flex-shrink: 0;
+    .se-intro-copy {
+      font-size: 16.5px;
+      line-height: 1.65;
+      color: var(--slate-600);
     }
 
-    .compliance-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .compliance-text strong {
-      font-family: var(--font-heading);
-      font-size: 12px;
-      font-weight: 800;
+    .se-intro-copy strong {
       color: var(--navy-900);
+      font-weight: 700;
     }
 
-    .compliance-text span {
-      font-size: 10.5px;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 5: STALIGHT SYNC AI PLATFORM (LARGE CRISP CARDS)
-    ------------------------------------------------------------- */
-    .sync-grid {
+    .se-pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      flex: 1;
-    }
-
-    .sync-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
-    }
-
-    .sync-card-media {
-      height: 155px;
-      width: 100%;
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-radius: 8px;
-      margin-bottom: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      padding: 6px;
-    }
-
-    .sync-card-media img {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      display: block;
-    }
-
-    .sync-card-title {
-      font-family: var(--font-heading);
-      font-size: 15.5px;
-      font-weight: 800;
-      color: var(--navy-900);
-      margin-bottom: 6px;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-    }
-
-    .sync-card-desc {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--text-body);
-      flex: 1;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 6: CAPACITY BUILDING: STALIGHT ACADEMY (ZERO BLANK SPACE)
-    ------------------------------------------------------------- */
-    .academy-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.25fr;
       gap: 24px;
       flex: 1;
     }
 
-    .academy-col {
+    .se-pillar-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 26px 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.045);
       display: flex;
       flex-direction: column;
+      justify-content: flex-start;
       gap: 14px;
     }
 
-    .academy-col-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--navy-900);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid #F1F5F9;
-    }
-
-    .track-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-left: 5px solid #EC4899;
-      border-radius: 10px;
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-    }
-
-    .track-card.alt {
-      border-left-color: #2563EB;
-    }
-
-    .track-title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .track-title {
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--navy-900);
-      text-transform: uppercase;
-    }
-
-    .track-badge {
+    .se-pillar-card.featured {
       background: #0F172A;
+      border-color: #0F172A;
       color: #FFFFFF;
+    }
+
+    .se-pillar-num {
       font-family: var(--font-mono);
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-
-    .track-desc {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--navy-800);
-    }
-
-    .modules-2x2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      flex: 1;
-    }
-
-    .module-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 10px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-    }
-
-    .module-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      letter-spacing: 1.5px;
+      color: var(--magenta-600);
       margin-bottom: 8px;
     }
 
-    .module-icon {
-      width: 30px;
-      height: 30px;
-      border-radius: 6px;
-      background: var(--purple-100);
-      color: var(--purple-700);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13.5px;
-      font-weight: 700;
+    .se-pillar-card.featured .se-pillar-num {
+      color: #F472B6;
     }
 
-    .module-name {
+    .se-pillar-card h3 {
       font-family: var(--font-heading);
-      font-size: 14px;
+      font-size: 21px;
       font-weight: 800;
-      color: var(--navy-900);
-      line-height: 1.2;
-    }
-
-    .module-desc {
-      font-size: 12.8px;
-      line-height: 1.45;
-      color: var(--text-body);
-      margin-bottom: 8px;
-      flex: 1;
-    }
-
-    .module-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 4px;
-    }
-
-    .module-tag {
-      font-size: 10.5px;
-      background: #F1F5F9;
-      color: var(--navy-800);
-      padding: 2px 7px;
-      border-radius: 4px;
-      font-family: var(--font-mono);
-      font-weight: 600;
-    }
-
-    .academy-bottom-bar {
-      margin-top: 16px;
-      background: linear-gradient(135deg, rgba(236,72,153,0.08) 0%, rgba(37,99,235,0.08) 100%);
-      border: 1px solid rgba(236,72,153,0.25);
-      border-radius: 8px;
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--navy-900);
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 7: DOMAIN & INDUSTRY VERTICALS (DEDICATED SLIDE)
-    ------------------------------------------------------------- */
-    .verticals-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      flex: 1;
-    }
-
-    .vertical-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-      position: relative;
-    }
-
-    .vertical-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 800;
+      line-height: 1.25;
       color: var(--navy-900);
       margin-bottom: 10px;
     }
 
-    .vertical-desc {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--text-body);
-      margin-bottom: 12px;
+    .se-pillar-card.featured h3 {
+      color: #FFFFFF;
+    }
+
+    .se-pillar-card p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--slate-600);
+      margin-bottom: 4px;
+    }
+
+    .se-pillar-card.featured p {
+      color: rgba(241, 245, 249, 0.82);
+    }
+
+    .se-pillar-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid #F1F5F9;
       flex: 1;
     }
 
-    .vertical-features {
+    .se-pillar-card.featured .se-pillar-list {
+      border-top-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .se-pillar-list li {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--navy-800);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .se-pillar-card.featured .se-pillar-list li {
+      color: #F8FAFC;
+    }
+
+    .se-pillar-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--navy-900);
+    }
+
+    .se-pillar-card.featured .se-pillar-list li::before {
+      background: #F472B6;
+    }
+
+    .se-standards-bar {
+      margin-top: 24px;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 16px 26px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.035);
+    }
+
+    .se-standard-item {
+      border-right: 1px solid #E2E8F0;
+      padding-right: 14px;
+    }
+
+    .se-standard-item:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+
+    .se-standard-item strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 2px;
+    }
+
+    .se-standard-item span {
+      font-size: 12px;
+      color: var(--slate-500);
+    }
+
+    /* Clean Product Showcase Gallery (Pages 06 & 07) */
+    .product-showcase {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .showcase-primary {
+      width: 100%;
+      height: 365px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      box-shadow: 0 20px 44px rgba(15, 23, 42, 0.11);
+      position: relative;
+    }
+
+    .showcase-primary img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+
+    .showcase-caption-bar {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      background: rgba(15, 23, 42, 0.56);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22);
+      color: #FFFFFF;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .showcase-subgrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .showcase-thumb {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+      position: relative;
+    }
+
+    .showcase-thumb-media {
+      height: 185px;
+      width: 100%;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .showcase-thumb-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+      display: block;
+    }
+
+    .showcase-thumb-label {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-family: var(--font-heading);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: rgba(15, 23, 42, 0.58);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 09: HOW WE WORK (ENGAGING DELIVERY ROADMAP & WORKING MODEL)
+    ----------------------------------------------------------------- */
+    .roadmap-stage {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 28px;
+    }
+
+    .roadmap-track-wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .roadmap-rail {
+      position: absolute;
+      top: 28px;
+      left: 56px;
+      right: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, #EC4899 0%, #8B5CF6 35%, #2563EB 70%, #0F172A 100%);
+      border-radius: 999px;
+      opacity: 0.32;
+      z-index: 0;
+    }
+
+    .roadmap-step {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .roadmap-node-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-right: 6px;
+    }
+
+    .roadmap-node {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #0F172A;
+      color: #FFFFFF;
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+      border: 4px solid #F6F8FB;
+    }
+
+    .roadmap-step-arrow {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--slate-500);
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    .roadmap-card {
+      width: 100%;
+      flex: 1;
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 325px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .roadmap-watermark {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      font-family: var(--font-heading);
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1;
+      color: #F1F5F9;
+      user-select: none;
+    }
+
+    .roadmap-phase-tag {
+      display: inline-flex;
+      align-self: flex-start;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      color: var(--navy-700);
+    }
+
+    .roadmap-card h3 {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.25;
+      position: relative;
+      z-index: 1;
+    }
+
+    .roadmap-card p {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--slate-600);
+      position: relative;
+      z-index: 1;
+    }
+
+    .roadmap-points {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      margin-bottom: 12px;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid #F1F5F9;
     }
 
-    .vertical-features li {
-      font-size: 12.8px;
+    .roadmap-points li {
+      font-size: 12.5px;
+      font-weight: 600;
       color: var(--navy-800);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .vertical-features li::before {
-      content: '\25B8';
-      color: var(--magenta-600);
-      font-size: 13px;
-    }
-
-    .vertical-bottom-ribbon {
-      margin-top: 16px;
-      background: #0F172A;
-      color: #FFFFFF;
-      border-radius: 8px;
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 8: REGIONAL & GLOBAL PRESENCE
-    ------------------------------------------------------------- */
-    .presence-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 24px;
-      flex: 1;
-    }
-
-    .presence-map-col {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-    }
-
-    .hubs-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .hub-badge {
-      background: #F8FAFC;
-      border: 1px solid #E2E8F0;
-      border-radius: 6px;
-      padding: 9px 12px;
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--navy-900);
     }
 
-    .hub-dot {
-      width: 8px;
-      height: 8px;
+    .roadmap-points li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
-      background: #EC4899;
+      background: var(--magenta-500);
       flex-shrink: 0;
     }
 
-    .hub-dot.blue {
-      background: #2563EB;
-    }
+    .roadmap-step.s2 .roadmap-points li::before { background: var(--violet-600); }
+    .roadmap-step.s3 .roadmap-points li::before { background: var(--blue-600); }
+    .roadmap-step.s4 .roadmap-points li::before { background: var(--navy-900); }
 
-    .presence-right-col {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .presence-hub-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-left: 5px solid #8B5CF6;
-      border-radius: 10px;
-      padding: 18px 20px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
-    }
-
-    .presence-hub-title {
-      font-family: var(--font-heading);
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--navy-900);
-      margin-bottom: 6px;
-    }
-
-    .presence-hub-desc {
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--navy-800);
-    }
-
-    /* -------------------------------------------------------------
-       SLIDE 9: SCALE METRICS & ACHIEVEMENTS
-    ------------------------------------------------------------- */
-    .metrics-top-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-      margin-bottom: 24px;
-    }
-
-    .metric-big-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 20px;
-      text-align: center;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
-    }
-
-    .metric-big-num {
-      font-family: var(--font-mono);
-      font-size: 40px;
-      font-weight: 800;
-      line-height: 1;
-      margin-bottom: 6px;
-      background: var(--grad-primary);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .metric-big-title {
-      font-family: var(--font-heading);
-      font-size: 14px;
-      font-weight: 800;
-      color: var(--navy-900);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .metric-big-sub {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    .achievements-grid {
+    .working-banner {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      border-radius: 16px;
+      padding: 22px 28px;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-      flex: 1;
+      gap: 28px;
+      color: #FFFFFF;
+      box-shadow: 0 18px 38px rgba(15, 23, 42, 0.14);
     }
 
-    .achievement-card {
-      background: #FFFFFF;
-      border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 22px;
+    .working-pillar {
       display: flex;
       flex-direction: column;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.03);
+      gap: 6px;
+      padding-right: 16px;
+      border-right: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .achievement-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
+    .working-pillar:last-child {
+      border-right: none;
+      padding-right: 0;
     }
 
-    .achievement-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 8px;
-      background: var(--magenta-100);
-      color: var(--magenta-600);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 19px;
-    }
-
-    .achievement-title {
+    .working-pillar h4 {
       font-family: var(--font-heading);
-      font-size: 16px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .working-pillar p {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: rgba(241, 245, 249, 0.78);
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 10: WORK WITH US (ENGAGEMENT MODELS)
+    ----------------------------------------------------------------- */
+    .engage-list {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+      margin-top: 10px;
+    }
+
+    .engage-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .engage-text h3 {
+      font-family: var(--font-heading);
+      font-size: 20px;
       font-weight: 800;
       color: var(--navy-900);
+      margin-bottom: 6px;
     }
 
-    .achievement-desc {
-      font-size: 13.8px;
-      line-height: 1.55;
-      color: var(--text-body);
-      flex: 1;
+    .engage-text p {
+      font-size: 15.5px;
+      line-height: 1.62;
+      color: var(--slate-600);
     }
 
-    /* -------------------------------------------------------------
-       SLIDE 10: STRATEGIC ALLIANCES & CLIENT TRUST (8 REAL CLIENTS ONLY)
-    ------------------------------------------------------------- */
-    .clients-grid {
+    /* -----------------------------------------------------------------
+       PAGE 11: TRUSTED BY (CLEAN EXECUTIVE CLIENT GRID)
+    ----------------------------------------------------------------- */
+    .clients-brochure-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      grid-template-rows: repeat(2, 1fr);
-      gap: 20px;
+      gap: 26px;
       flex: 1;
+      align-content: center;
     }
 
-    .client-card {
+    .client-tile {
       background: #FFFFFF;
       border: 1px solid #E2E8F0;
-      border-radius: 12px;
-      padding: 20px 22px;
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.045);
+      padding: 28px 22px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
       text-align: center;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
-      transition: transform 0.2s;
+      gap: 10px;
     }
 
-    .client-logo-box {
-      height: 80px;
-      width: 100%;
+    .client-tile-logo {
+      height: 76px;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 12px;
-      overflow: hidden;
+      margin-bottom: 4px;
     }
 
-    .client-logo-box img {
-      max-height: 72px;
-      max-width: 85%;
-      width: auto;
-      height: auto;
+    .client-tile-logo img {
+      max-height: 68px;
+      max-width: 160px;
       object-fit: contain;
     }
 
-    .client-name {
+    .client-tile h4 {
       font-family: var(--font-heading);
       font-size: 15.5px;
       font-weight: 800;
       color: var(--navy-900);
-      line-height: 1.25;
-      margin-bottom: 4px;
     }
 
-    .client-type {
+    .client-tile span {
       font-size: 11px;
-      color: var(--magenta-600);
+      font-weight: 700;
+      color: var(--slate-500);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .client-tile p {
+      font-size: 13px;
+      color: var(--slate-600);
+      line-height: 1.5;
+    }
+
+    /* -----------------------------------------------------------------
+       PAGE 12: CONNECT WITH US (BACK COVER)
+    ----------------------------------------------------------------- */
+    .connect-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px 64px;
+      margin-top: 28px;
+      max-width: 1020px;
+    }
+
+    .connect-item {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      text-decoration: none;
+      color: inherit;
+      padding: 10px 14px;
+      border-radius: 14px;
+      transition: background 0.18s ease, transform 0.18s ease;
+      cursor: pointer;
+    }
+
+    .connect-item:hover {
+      background: rgba(255, 255, 255, 0.85);
+      transform: translateY(-2px);
+    }
+
+    .connect-item:hover .connect-meta span {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .connect-circle {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: #0F172A;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+    }
+
+    .connect-circle svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .connect-meta small {
+      display: block;
+      font-size: 11.5px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 8px;
+      letter-spacing: 1px;
+      color: var(--slate-500);
+      margin-bottom: 2px;
     }
 
-    .client-desc {
-      font-size: 12px;
-      line-height: 1.45;
-      color: var(--navy-700);
-    }
-
-    .clients-bottom-bar {
-      margin-top: 16px;
-      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
-      color: #FFFFFF;
-      border-radius: 8px;
-      padding: 13px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-      flex-shrink: 0;
-    }
-
-    .clients-metric-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+    .connect-meta span,
+    .connect-meta a {
+      font-size: 19px;
       font-weight: 600;
+      color: var(--navy-800);
+      text-decoration: none;
     }
 
-    .clients-metric-item span.num {
-      font-family: var(--font-mono);
-      font-weight: 800;
-      color: #EC4899;
-    }
-
-    /* -------------------------------------------------------------
+    /* -----------------------------------------------------------------
        PRINT MEDIA QUERY (EXACT A4 LANDSCAPE)
-    ------------------------------------------------------------- */
+    ----------------------------------------------------------------- */
     @media print {
-      body {
-        background: #FFFFFF !important;
+      @page {
+        size: A4 landscape;
+        margin: 0;
+      }
+      html, body {
+        width: 297mm !important;
         margin: 0 !important;
         padding: 0 !important;
+        background: #FFFFFF !important;
       }
       .deck-toolbar {
         display: none !important;
@@ -1540,1335 +1609,1224 @@
       .deck-container {
         padding: 0 !important;
         gap: 0 !important;
+        margin: 0 !important;
+        display: block !important;
       }
       .sheet {
-        width: 297mm !important;
-        height: 210mm !important;
-        border: none !important;
-        border-radius: 0 !important;
+        display: flex !important;
         box-shadow: none !important;
         margin: 0 !important;
+        width: 1414px !important;
+        height: 1000px !important;
+        zoom: 0.79;
         page-break-after: always !important;
-        page-break-inside: avoid !important;
+        break-after: page !important;
+        break-inside: avoid !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
       }
-      @page {
-        size: 297mm 210mm landscape;
-        margin: 0;
+      .sheet:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+      .sheet *,
+      .sheet *::before,
+      .sheet *::after {
+        box-shadow: none !important;
+        filter: none !important;
+      }
+      .expertise-medallion {
+        border: 1px solid #E2E8F0 !important;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- =============================================================
-       BOTTOM PRESENTATION TOOLBAR (NEVER OBSCORES HEADERS)
-  ============================================================= -->
-  <aside class="deck-toolbar" id="deckToolbar" aria-label="Deck controls">
-    <button type="button" class="deck-btn" id="btnPrev" title="Previous Slide (Left Arrow)">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+  <!-- FLOATING DECK CONTROLS -->
+  <nav class="deck-toolbar" aria-label="Brochure Controls">
+    <a href="/" class="deck-btn" title="Back to Stalight Website">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Home
+    </a>
+    <button class="deck-btn" id="btn-prev" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
       Prev
     </button>
-    <div class="page-counter" id="pageCounter">Page 1 of 10</div>
-    <button type="button" class="deck-btn" id="btnNext" title="Next Slide (Right Arrow)">
+    <span class="page-counter" id="page-counter">01 / 12</span>
+    <button class="deck-btn" id="btn-next" type="button">
       Next
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
     </button>
-    <button type="button" class="deck-btn primary" id="btnPrint" title="Print to A4 PDF">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4H7v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
-      Save as PDF
+    <button class="deck-btn" id="btn-view-all" type="button">View All</button>
+    <button class="deck-btn primary" id="btn-print" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+      Save PDF
     </button>
-    <button type="button" class="deck-btn" id="btnOverview" title="View All Pages">
-      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      View All
-    </button>
-  </aside>
+  </nav>
 
-  <!-- =============================================================
-       DECK CONTAINER: 10 A4 LANDSCAPE SLIDES
-  ============================================================= -->
-  <main class="deck-container">
+  <main class="deck-container" id="deck-container">
 
-    <!-- SLIDE 1: COVER SLIDE (HERO PRESENTATION DECK) -->
-    <article class="sheet cover-sheet" id="slide-1" data-page="1">
-      <div class="cover-deck-body">
-        <div class="cover-badge">
-          <span class="dot"></span>
-          Official Corporate Profile &amp; Presentation Deck
-        </div>
-        
-        <div class="cover-logo-wrap">
-          <img src="profile_assets/stalight_presentation_logo.png" alt="Stalight Technologies">
-        </div>
-        
-        <h1 class="cover-title">
-          STALIGHT <span class="grad-text">TECHNOLOGIES</span>
-        </h1>
-        
-        <div class="cover-sub">
-          Enterprise Intelligence Software Solutions
-        </div>
-        
-        <div class="cover-quote">
-          &ldquo;Where Innovation Meets Enterprise Software&rdquo;
-        </div>
-        
-        <!-- Business Areas Pill Matrix -->
-        <div class="cover-pills-row">
-          <div class="cover-pill">
-            <span style="color: #ec4899; font-size: 14px;">●</span> Enterprise Platforms
-          </div>
-          <div class="cover-pill">
-            <span style="color: #8b5cf6; font-size: 14px;">●</span> Software Development
-          </div>
-          <div class="cover-pill">
-            <span style="color: #3b82f6; font-size: 14px;">●</span> IT Services &amp; Operations
-          </div>
-          <div class="cover-pill">
-            <span style="color: #06b6d4; font-size: 14px;">●</span> Technical Training &amp; Mentorship
-          </div>
-          <div class="cover-pill">
-            <span style="color: #10b981; font-size: 14px;">●</span> Growth &amp; Marketing
-          </div>
-        </div>
-        
-        <div class="cover-contact-row">
-          <span><strong>Headquarters:</strong> Bengaluru, Karnataka, India</span>
-          <span style="color: #cbd5e1;">•</span>
-          <span><strong>Official Portal:</strong> www.stalight.in</span>
-          <span style="color: #cbd5e1;">•</span>
-          <span><strong>Inquiries:</strong> support@stalight.in</span>
-        </div>
+    <!-- ==================== COVER PAGE 00 ==================== -->
+    <article class="sheet cover-page-0" id="slide-0" data-page="0">
+      <div class="cover0-bg-image">
+        <img src="profile_assets/background.png" alt="Stalight Architectural Vision" />
       </div>
-      
-      <footer class="cover-footer">
-        <div class="footer-left">
-          <span style="font-weight: 600; color: #334155;">Stalight Technologies Private Limited</span>
-          <span class="sep">•</span>
-          <span>www.stalight.in</span>
-          <span class="sep">•</span>
-          <span>support@stalight.in</span>
+
+      <svg class="cover0-waves-svg" viewBox="0 0 1414 1000" preserveAspectRatio="none">
+        <!-- Upper-left to right-diagonal white sweep masking the architectural photo -->
+        <path d="M 0 0 L 1414 0 L 1414 210 C 1180 340, 880 620, 560 880 L 0 880 Z" fill="#FFFFFF" fill-opacity="0.96"/>
+        <!-- Soft translucent slate secondary wave -->
+        <path d="M 0 740 C 260 660, 480 820, 760 890 C 1020 950, 1240 820, 1414 640 L 1414 1000 L 0 1000 Z" fill="#F1F5F9" fill-opacity="0.72"/>
+        <!-- Crisp foreground white wave across bottom -->
+        <path d="M 0 810 C 240 770, 500 910, 780 940 C 1040 968, 1260 870, 1414 700 L 1414 1000 L 0 1000 Z" fill="#FFFFFF"/>
+      </svg>
+
+      <div class="cover0-shell">
+        <header class="cover0-top">
+          <div class="cover0-brand">
+            <img src="profile_assets/stalight_presentation_logo.png" alt="Stalight Logo" />
+            <div class="cover0-brand-words">
+              <span class="cover0-brand-name">STALIGHT</span>
+              <span class="cover0-brand-sub">Technologies Private Limited</span>
+            </div>
+          </div>
+
+          
+        </header>
+
+        <div class="cover0-hero">
+          <h1 class="cover0-title">
+            Your Partner<br />
+            in Technology<span style="color:var(--magenta-500);">.</span>
+          </h1>
+          <div class="cover0-accent-bar"></div>
+          <p class="cover0-subtitle">
+            Building reliable, scalable, and modern digital solutions for institutions and enterprises.
+          </p>
         </div>
-        <div class="footer-right">
-          <span>CONFIDENTIAL &amp; PROPRIETARY</span>
-          <span class="slide-number-badge">SLIDE 01 / 10</span>
-        </div>
-      </footer>
+
+        <footer class="cover0-bottom">
+          <div class="cover0-location">
+            <strong>Bengaluru, Karnataka</strong>
+            <span>Software &bull; IT Services &bull; Training &bull; Growth</span>
+          </div>
+          <div class="cover0-site">www.stalight.in</div>
+        </footer>
+      </div>
     </article>
 
-    <!-- SLIDE 2: ABOUT STALIGHT (ZERO BLANK SPACE) -->
-    <article class="sheet" id="slide-2" data-page="2">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">ABOUT STALIGHT: <span class="grad">INDIA&rsquo;S TECH REVOLUTION</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
+    <!-- ==================== PAGE 01: ABOUT STALIGHT & LEGAL INFO ==================== -->
+    <article class="sheet light-page" id="slide-1" data-page="1">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
 
-      <div class="sheet-content">
-        <div class="about-lead-box">
-          Founded in <strong>2021</strong>, <strong>Stalight Technologies Pvt. Ltd.</strong> is a high-velocity enterprise software and cognitive intelligence corporation headquartered in <strong>Bengaluru, Karnataka</strong>. As India&rsquo;s higher education institutions and modern enterprise sectors undergo unprecedented cloud migration, Stalight serves as the foundational technology backbone&mdash;delivering fault-tolerant ERP architectures, cognitive AI interview suites, and mission-critical cloud development to over 50,000 active daily users.
-        </div>
+      <div class="brochure-inner">
+        <h2 class="brochure-title">About Stalight<span class="dot">.</span></h2>
+        <p class="brochure-lead" style="margin-bottom: 24px;">
+          <strong>Stalight Technologies Private Limited</strong> is a Bengaluru-based technology company building dependable software systems, managed IT infrastructure, and practical digital platforms for institutions and modern businesses.
+        </p>
 
-        <div class="about-main-grid">
-          <!-- Col 1: Purpose & Tenets -->
-          <div class="about-col-card">
-            <div class="about-col-title">Foundational Mission &amp; Vision</div>
-            <div class="about-item-card">
-              <div class="about-item-icon">M</div>
-              <div class="about-item-content">
-                <h4>Our Enterprise Mission</h4>
-                <p>To eliminate institutional software fragmentation across India by engineering world-class, cloud-native ERPs, automated AI code evaluation platforms, and modern enterprise applications with zero barrier to adoption.</p>
-              </div>
+        <div class="about-split-grid">
+          <div class="about-card-panel">
+            <div>
+              <div class="about-panel-kicker">Corporate Overview</div>
+              <h3 class="about-panel-heading">Who We Are &amp; How We Build</h3>
+              <p class="about-panel-copy" style="margin-bottom: 14px;">
+                Headquartered in Rajajinagar, Bengaluru, Stalight Technologies partners with higher education campuses and growing enterprises to replace fragmented manual processes with unified, reliable digital systems.
+              </p>
+              <p class="about-panel-copy" style="margin-bottom: 14px;">
+                Our work combines custom engineering with our own flagship software platforms—<strong>Stalight Campus ERP</strong> and <strong>Stalight Sync AI</strong>—giving clients a single partner from architecture and deployment to long-term support.
+              </p>
+              <p class="about-panel-copy">
+                From initial discovery to cloud deployment and ongoing operations, our Bengaluru team works as a dedicated, long-term technology partner for every organization we serve.
+              </p>
             </div>
-            <div class="about-item-card">
-              <div class="about-item-icon">V</div>
-              <div class="about-item-content">
-                <h4>Our 2030 Vision</h4>
-                <p>To power 1,000,000+ daily engineers and learners across Pan-India, standing as the standard operating system for outcome-based technical education, compliance governance, and corporate recruitment.</p>
+
+            <div class="about-pillars-list">
+              <div class="about-pillar-mini">
+                <strong>Engineering-Led</strong>
+                <span>Clean, maintainable systems built around real operational workflows.</span>
               </div>
-            </div>
-            <div class="about-item-card">
-              <div class="about-item-icon">&hearts;</div>
-              <div class="about-item-content">
-                <h4>Core Philosophy: Speed &amp; Integrity</h4>
-                <p>Architecting sub-second microservices, strict data sovereignty, SOC-2 alignment, and intuitive user experiences engineered for students, university deans, and enterprise CXOs alike.</p>
+              <div class="about-pillar-mini">
+                <strong>In-House Platforms</strong>
+                <span>Purpose-built Campus ERP and Sync AI products in active use.</span>
+              </div>
+              <div class="about-pillar-mini">
+                <strong>Transparent Delivery</strong>
+                <span>Clear milestones, weekly reviews, and direct team ownership.</span>
+              </div>
+              <div class="about-pillar-mini">
+                <strong>Long-Term Support</strong>
+                <span>Reliable post-launch cloud operations and continuous scaling.</span>
               </div>
             </div>
           </div>
 
-          <!-- Col 2: Engineering Tenets -->
-          <div class="about-col-card">
-            <div class="about-col-title">Core Engineering Tenets</div>
-            <div class="about-item-card">
-              <div class="about-item-icon">&Delta;</div>
-              <div class="about-item-content">
-                <h4>High-Velocity Cloud Architecture</h4>
-                <p>Automated multi-region failover, Kubernetes container clusters, and distributed Redis caching ensuring 99.98% SLA even during peak university fee-submission deadlines.</p>
-              </div>
-            </div>
-            <div class="about-item-card">
-              <div class="about-item-icon">&infin;</div>
-              <div class="about-item-content">
-                <h4>Cognitive AI &amp; Autonomous Systems</h4>
-                <p>Bespoke deep-learning models for sub-second facial recognition attendance (<450ms), speech sentiment interview scoring, and automated code complexity (Big-O) analysis.</p>
-              </div>
-            </div>
-            <div class="about-item-card">
-              <div class="about-item-icon">&sect;</div>
-              <div class="about-item-content">
-                <h4>Institutional Compliance &amp; Audit Ready</h4>
-                <p>Native compliance engines built specifically for NAAC A++ accreditation, NBA criteria mapping, AICTE regulatory guidelines, and ISO 27001 data encryption standards.</p>
-              </div>
-            </div>
-          </div>
-        </div>
+          <div class="about-card-panel dark">
+            <div>
+              <div class="about-panel-kicker">Statutory Registry</div>
+              <h3 class="about-panel-heading">Corporate &amp; Legal Information</h3>
 
-        <div class="about-bottom-stats">
-          <div class="about-stat-box">
-            <div class="about-stat-num">50,000+</div>
-            <div class="about-stat-label">Daily Active Users</div>
-          </div>
-          <div class="about-stat-box">
-            <div class="about-stat-num">15+</div>
-            <div class="about-stat-label">University Campuses</div>
-          </div>
-          <div class="about-stat-box">
-            <div class="about-stat-num">99.98%</div>
-            <div class="about-stat-label">Production Uptime</div>
-          </div>
-          <div class="about-stat-box">
-            <div class="about-stat-num">100%</div>
-            <div class="about-stat-label">Data Sovereignty in India</div>
+              <div class="legal-registry-list">
+                <div class="legal-row">
+                  <small>Registered Entity Name</small>
+                  <span>STALIGHT TECHNOLOGIES PRIVATE LIMITED</span>
+                </div>
+
+                <div class="legal-two-col">
+                  <div class="legal-row">
+                    <small>Corporate Identity Number (CIN)</small>
+                    <span class="mono">U62090KA2026PTC221152</span>
+                  </div>
+                  <div class="legal-row">
+                    <small>Date of Incorporation</small>
+                    <span>18 May 2026</span>
+                  </div>
+                </div>
+
+                <div class="legal-two-col">
+                  <div class="legal-row">
+                    <small>PAN</small>
+                    <span class="mono">ABTCS8108E</span>
+                  </div>
+                  <div class="legal-row">
+                    <small>TAN</small>
+                    <span class="mono">BLRS26972I</span>
+                  </div>
+                </div>
+
+                <div class="legal-row">
+                  <small>Jurisdiction &amp; Registrar</small>
+                  <span>Registrar of Companies, Central Registration Centre (MCA, Govt. of India)</span>
+                </div>
+
+                <div class="legal-row">
+                  <small>Registered Office Address</small>
+                  <span>No. 129, 1st Block, Dr. Rajkumar Road, Rajajinagar, Bengaluru &ndash; 560010, Karnataka, India</span>
+                </div>
+
+                <div class="legal-two-col" style="padding-top: 4px; border-bottom: none; padding-bottom: 0;">
+                  <div class="legal-row">
+                    <small>Official Portal</small>
+                    <span>www.stalight.in</span>
+                  </div>
+                  <div class="legal-row">
+                    <small>Corporate Email</small>
+                    <span>contact@stalight.in</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Corporate Capability Statement</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 02</span>
-          <span class="footer-page-pill">02 / 10</span>
-        </div>
-      </footer>
+      <div class="page-ribbon">01</div>
     </article>
 
-    <!-- SLIDE 3: OUR CORE SERVICES (FULL-HEIGHT, NO BLANK SPACE, BALANCED CARDS) -->
-    <article class="sheet" id="slide-3" data-page="3">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">OUR CORE SERVICES: <span class="grad">ENTERPRISE-GRADE TECH SOLUTIONS</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
+    <!-- ==================== PAGE 02: OUR SERVICES ==================== -->
+    <article class="sheet light-page" id="slide-2" data-page="2">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
 
-      <div class="sheet-content">
-        <div class="services-lead-box">
-          <strong>Enterprise-Grade Tech Services.</strong> We deliver scalable software solutions engineered for the demands of the modern enterprise. Backed by deep industry expertise, we transform traditional workflows into intelligent digital experiences.
+      <div class="brochure-inner">
+        <h2 class="brochure-title">Our Services<span class="dot">.</span></h2>
+        <p class="brochure-lead">
+          End-to-end technology delivery from our Bengaluru headquarters—spanning custom software engineering, managed IT operations, technical career training, digital growth, and our flagship platforms.
+        </p>
+
+        <div class="diamonds-stage">
+          <div class="diamond-cluster">
+            <div class="diamond-mini m1"></div>
+            <div class="diamond-mini m2"></div>
+            <div class="diamond-mini m3"></div>
+            <div class="diamond-mini m4"></div>
+            <div class="diamond-mini m5"></div>
+            <div class="diamond-mini m6"></div>
+            <div class="diamond-mini m7"></div>
+            <div class="diamond-mini m8"></div>
+            <div class="diamond-mini m9"></div>
+
+            <div class="diamond-tile d1">
+              <div class="diamond-content">
+                <div class="diamond-kicker"><span class="tag">Web &amp; Cloud</span> Apps</div>
+                <div class="diamond-main">SOFTWARE DEVELOPMENT</div>
+              </div>
+            </div>
+
+            <div class="diamond-tile d2">
+              <div class="diamond-content">
+                <div class="diamond-kicker"><span class="tag">Managed</span> Infra</div>
+                <div class="diamond-main">IT SERVICES</div>
+              </div>
+            </div>
+
+            <div class="diamond-tile d3">
+              <div class="diamond-content">
+                <div class="diamond-kicker"><span class="tag">Industry</span> Bootcamps</div>
+                <div class="diamond-main">CAREER TRAINING</div>
+              </div>
+            </div>
+
+            <div class="diamond-tile d4">
+              <div class="diamond-content">
+                <div class="diamond-kicker"><span class="tag">SEO &amp;</span> Brand</div>
+                <div class="diamond-main">GROWTH &amp; MARKETING</div>
+              </div>
+            </div>
+
+            <div class="diamond-tile d5">
+              <div class="diamond-content">
+                <div class="diamond-kicker"><span class="tag">Campus &amp; Sync</span></div>
+                <div class="diamond-main">FLAGSHIP PLATFORMS</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">02</div>
+    </article>
+
+    <!-- ==================== PAGE 03: OPERATIONAL IMPACT ==================== -->
+    <article class="sheet light-page" id="slide-3" data-page="3">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <h2 class="brochure-title">Operational Impact<span class="dot">.</span></h2>
+        <p class="brochure-lead">
+          A disciplined balance of custom engineering, managed infrastructure, workforce readiness, and digital growth—delivering measurable outcomes for institutions and enterprises.
+        </p>
+
+        <div class="charts-split">
+          <!-- LEFT: SERVICE & PRACTICE MIX -->
+          <div class="chart-panel">
+            <div class="chart-heading">Practice Allocation &amp;<br />Service Portfolio:</div>
+            <svg viewBox="0 0 420 400" width="400" height="380" role="img" aria-label="Practice Allocation and Service Portfolio">
+              <!-- Software Engineering (40%) -->
+              <path d="M 205 200 L 205 55 A 145 145 0 0 0 120 317 Z" fill="#EC4899" stroke="#F6F8FB" stroke-width="5"/>
+              <!-- Capability Building (20%) -->
+              <path d="M 205 205 L 122 320 A 145 145 0 0 0 288 320 Z" fill="#7C3AED" stroke="#F6F8FB" stroke-width="5"/>
+              <!-- IT Operations (25%) -->
+              <path d="M 215 195 L 215 55 A 145 145 0 0 1 358 195 Z" fill="#0F172A" stroke="#F6F8FB" stroke-width="5"/>
+              <!-- Digital Growth (15%) -->
+              <path d="M 215 205 L 358 205 A 145 145 0 0 1 292 318 Z" fill="#2563EB" stroke="#F6F8FB" stroke-width="5"/>
+
+              <text x="128" y="176" fill="#FFFFFF" font-family="Montserrat" font-weight="800" font-size="25" text-anchor="middle">40%</text>
+              <text x="128" y="198" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-weight="600" font-size="12" text-anchor="middle">Software Eng.</text>
+
+              <text x="278" y="142" fill="#FFFFFF" font-family="Montserrat" font-weight="800" font-size="24" text-anchor="middle">25%</text>
+              <text x="278" y="164" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-weight="600" font-size="12" text-anchor="middle">IT Operations</text>
+
+              <text x="205" y="294" fill="#FFFFFF" font-family="Montserrat" font-weight="800" font-size="21" text-anchor="middle">20%</text>
+              <text x="205" y="313" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-weight="600" font-size="11" text-anchor="middle">Capability</text>
+
+              <text x="296" y="246" fill="#FFFFFF" font-family="Montserrat" font-weight="800" font-size="20" text-anchor="middle">15%</text>
+              <text x="296" y="264" fill="#FFFFFF" font-family="Plus Jakarta Sans" font-weight="600" font-size="11" text-anchor="middle">Growth</text>
+
+              <text x="36" y="200" fill="#475569" font-family="Montserrat" font-weight="700" font-size="12" letter-spacing="2.2" transform="rotate(-90 36 200)" text-anchor="middle">TECHNOLOGY &amp; INFRA</text>
+              <text x="386" y="200" fill="#475569" font-family="Montserrat" font-weight="700" font-size="12" letter-spacing="2.2" transform="rotate(90 386 200)" text-anchor="middle">TALENT &amp; GROWTH</text>
+            </svg>
+          </div>
+
+          <div class="charts-divider"></div>
+
+          <!-- RIGHT: VERTICAL BAR BENCHMARKS -->
+          <div class="chart-panel">
+            <div class="chart-heading">Enterprise Delivery &amp;<br />Engagement Footprint:</div>
+            <div class="bar-chart-box">
+              <div class="bar-col">
+                <div class="bar-val">4</div>
+                <div class="bar-fill b1"><span>Practice Areas</span></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar-val">100%</div>
+                <div class="bar-fill b2"><span>IP Ownership</span></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar-val">8+</div>
+                <div class="bar-fill b3"><span>Partnerships</span></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar-val">2</div>
+                <div class="bar-fill b4"><span>Flagship Suites</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">03</div>
+    </article>
+
+    <!-- ==================== PAGE 04: OUR EXPERTISE ==================== -->
+    <article class="sheet light-page" id="slide-4" data-page="4">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <h2 class="brochure-title">Our Expertise<span class="dot">.</span></h2>
+        <p class="brochure-lead" style="margin-bottom: 20px;">
+          End-to-end engineering, cloud infrastructure, intelligent platforms, and workforce capability services delivered from our Bengaluru headquarters.
+        </p>
+
+        <div class="expertise-grid">
+          <!-- 1. Enterprise Software Engineering -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="6" y="8" width="36" height="24" rx="3" fill="#0F172A"/>
+                <rect x="9" y="11" width="30" height="16" rx="1.5" fill="#FFFFFF"/>
+                <path d="M18 36h12M24 32v4" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M17 19l4-4 3 3 5-5" stroke="#EC4899" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="13" y="22" width="10" height="2.5" rx="1" fill="#0F172A"/>
+                <rect x="25" y="22" width="10" height="2.5" rx="1" fill="#2563EB"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Enterprise Software<br />Engineering</div>
+            </div>
+          </div>
+
+          <!-- 2. Stalight Campus ERP -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 8L8 16l16 8 16-8-16-8z" fill="#0F172A"/>
+                <path d="M14 20v9c0 3 4.5 6 10 6s10-3 10-6v-9" stroke="#0F172A" stroke-width="2.5" fill="#EFF6FF"/>
+                <path d="M38 17v11" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="38" cy="30" r="2.2" fill="#EC4899"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Stalight Campus ERP</div>
+            </div>
+          </div>
+
+          <!-- 3. Stalight Sync AI Suite -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M18 6v5M24 6v5M30 6v5M18 37v5M24 37v5M30 37v5M6 18h5M6 24h5M6 30h5M37 18h5M37 24h5M37 30h5" stroke="#EC4899" stroke-width="2.2" stroke-linecap="round"/>
+                <rect x="11" y="11" width="26" height="26" rx="4" fill="#0F172A"/>
+                <rect x="15" y="15" width="18" height="18" rx="2" fill="#FFFFFF"/>
+                <text x="24" y="28" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="11" fill="#0F172A">AI</text>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Stalight Sync AI Suite</div>
+            </div>
+          </div>
+
+          <!-- 4. Managed Cloud & DevOps -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M14 24h21a6 6 0 001.2-11.9A9 9 0 0018.8 10 7 7 0 0014 24z" fill="#0F172A"/>
+                <rect x="12" y="27" width="24" height="5.5" rx="1.5" fill="#EC4899"/>
+                <rect x="12" y="34.5" width="24" height="5.5" rx="1.5" fill="#2563EB"/>
+                <circle cx="16" cy="29.8" r="1.2" fill="#FFFFFF"/>
+                <circle cx="16" cy="37.3" r="1.2" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Managed Cloud &amp;<br />DevOps</div>
+            </div>
+          </div>
+
+          <!-- 5. iOS & Android Mobile Apps -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="14" y="7" width="20" height="34" rx="4" fill="#0F172A"/>
+                <rect x="17" y="11" width="14" height="24" rx="1.5" fill="#FFFFFF"/>
+                <rect x="10" y="15" width="11" height="7" rx="1.5" fill="#EC4899"/>
+                <rect x="27" y="22" width="11" height="7" rx="1.5" fill="#2563EB"/>
+                <circle cx="24" cy="38" r="1.4" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">iOS &amp; Android<br />Mobile Apps</div>
+            </div>
+          </div>
+
+          <!-- 6. Biometric & Facial Attendance -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M10 16v-4a2 2 0 012-2h4M32 10h4a2 2 0 012 2v4M38 32v4a2 2 0 01-2 2h-4M16 38h-4a2 2 0 01-2-2v-4" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="24" cy="21" r="5" fill="#0F172A"/>
+                <path d="M15 33c1.8-4 5-6 9-6s7.2 2 9 6" fill="#2563EB"/>
+                <line x1="12" y1="24" x2="36" y2="24" stroke="#EC4899" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Biometric &amp; Facial<br />Attendance</div>
+            </div>
+          </div>
+
+          <!-- 7. AI Consultation & Automation -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="7" fill="#0F172A"/>
+                <circle cx="24" cy="10" r="3.5" fill="#EC4899"/>
+                <circle cx="37" cy="24" r="3.5" fill="#2563EB"/>
+                <circle cx="24" cy="38" r="3.5" fill="#EC4899"/>
+                <circle cx="11" cy="24" r="3.5" fill="#2563EB"/>
+                <path d="M24 13.5V17M33.5 24H31M24 34.5V31M14.5 24H17" stroke="#0F172A" stroke-width="2.2"/>
+                <path d="M21.5 24l2 2 3.5-4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">AI Consultation &amp;<br />Automation</div>
+            </div>
+          </div>
+
+          <!-- 8. Stalight Academy Bootcamps -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 8a11 11 0 00-6 20.2V32h12v-3.8A11 11 0 0024 8z" fill="#0F172A"/>
+                <rect x="19" y="34" width="10" height="3" rx="1" fill="#EC4899"/>
+                <rect x="20.5" y="38.5" width="7" height="2.5" rx="1" fill="#0F172A"/>
+                <circle cx="24" cy="18.5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="24" cy="18.5" r="2" fill="#EC4899"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Stalight Academy<br />Bootcamps</div>
+            </div>
+          </div>
+
+          <!-- 9. Growth & Performance Marketing -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="9" y="26" width="5" height="12" rx="1.5" fill="#0F172A"/>
+                <rect x="17" y="21" width="5" height="17" rx="1.5" fill="#2563EB"/>
+                <rect x="25" y="16" width="5" height="22" rx="1.5" fill="#0F172A"/>
+                <rect x="33" y="11" width="5" height="27" rx="1.5" fill="#EC4899"/>
+                <path d="M10 19l9-6 7 4 11-8" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Growth &amp; Performance<br />Marketing</div>
+            </div>
+          </div>
+
+          <!-- 10. Cybersecurity & Data Sovereignty -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 7l13 5v11c0 8.5-5.5 15.5-13 18-7.5-2.5-13-9.5-13-18V12l13-5z" fill="#0F172A"/>
+                <rect x="18" y="21" width="12" height="9" rx="2" fill="#EC4899"/>
+                <path d="M20.5 21v-2.5a3.5 3.5 0 017 0V21" stroke="#FFFFFF" stroke-width="2.2"/>
+                <circle cx="24" cy="25.5" r="1.4" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">Cybersecurity &amp;<br />Data Sovereignty</div>
+            </div>
+          </div>
+
+          <!-- 11. API Gateways & Microservices -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="13" fill="#0F172A"/>
+                <ellipse cx="24" cy="24" rx="6" ry="13" stroke="#FFFFFF" stroke-width="1.8"/>
+                <line x1="11" y1="24" x2="37" y2="24" stroke="#FFFFFF" stroke-width="1.8"/>
+                <circle cx="36" cy="14" r="4" fill="#EC4899"/>
+                <circle cx="12" cy="34" r="4" fill="#2563EB"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">API Gateways &amp;<br />Microservices</div>
+            </div>
+          </div>
+
+          <!-- 12. 24/7 Cloud NOC Operations -->
+          <div class="expertise-item">
+            <div class="expertise-medallion">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="8" y="10" width="32" height="22" rx="3" fill="#0F172A"/>
+                <rect x="11" y="13" width="26" height="15" rx="1.5" fill="#FFFFFF"/>
+                <path d="M13 21h5l2.5-5 3.5 9 2.5-4H35" stroke="#EC4899" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M18 37h12M24 32v5" stroke="#0F172A" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="expertise-text">
+              <div class="expertise-label">24/7 Cloud NOC<br />Operations</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">04</div>
+    </article>
+
+    <!-- ==================== PAGE 05: SOFTWARE ENGINEERING ==================== -->
+    <article class="sheet light-page" id="slide-5" data-page="5">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <div class="se-top-split">
+          <div>
+            <div class="brochure-eyebrow">Our Expertise<span class="dot">.</span></div>
+            <h2 class="brochure-title">Software<br />Engineering<span class="dot">.</span></h2>
+          </div>
+          <p class="se-intro-copy">
+            <strong>Stalight Technologies</strong> designs and builds custom software tailored to how your organization operates—turning manual workflows into dependable web, mobile, and cloud products handled end-to-end by our Bengaluru engineering team.
+          </p>
         </div>
 
-        <div class="services-premier-grid">
-          <!-- Card 1: Software Development -->
-          <div class="service-premier-card">
-            <div class="service-premier-media">
-              <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80" onerror="this.src='profile_assets/carrier1.jpg'" alt="Software Development">
+        <div class="se-pillars-grid">
+          <div class="se-pillar-card featured">
+            <div>
+              <div class="se-pillar-num">TRACK 01</div>
+              <h3>Web &amp; SaaS Platforms</h3>
+              <p>Custom multi-tenant web applications, executive dashboards, and internal portals built for clarity, speed, and everyday reliability.</p>
             </div>
-            <div class="service-floating-icon">
-              &lt;/&gt;
+            <ul class="se-pillar-list">
+              <li>Admin &amp; Operations Consoles</li>
+              <li>Customer &amp; Student Web Portals</li>
+              <li>Role-Based Access Workflows</li>
+              <li>Real-Time Analytics &amp; Reporting</li>
+              <li>Automated Document &amp; PDF Exports</li>
+            </ul>
+          </div>
+
+          <div class="se-pillar-card">
+            <div>
+              <div class="se-pillar-num">TRACK 02</div>
+              <h3>Mobile App Engineering</h3>
+              <p>Intuitive native and cross-platform iOS &amp; Android applications crafted for students, staff, and on-the-move enterprise teams.</p>
             </div>
-            <div class="service-premier-body">
-              <div>
-                <div class="service-premier-title">Software Development</div>
-                <p class="service-premier-desc">Architecting resilient, hyper-scaled custom applications that drive core business transformation and modernize legacy ecosystems.</p>
-                <ul class="service-premier-bullets">
-                  <li>Cloud-native microservices &amp; multi-tenant SaaS</li>
-                  <li>High-throughput React 19, Next.js &amp; Node.js backends</li>
-                  <li>Enterprise REST &amp; GraphQL API integrations</li>
+            <ul class="se-pillar-list">
+              <li>iOS &amp; Android Companion Apps</li>
+              <li>Offline-Ready Field &amp; Campus Sync</li>
+              <li>Real-Time Push Notifications</li>
+              <li>Biometric &amp; Geofenced Check-Ins</li>
+              <li>App Store &amp; Play Store Deployment</li>
+            </ul>
+          </div>
+
+          <div class="se-pillar-card featured">
+            <div>
+              <div class="se-pillar-num">TRACK 03</div>
+              <h3>APIs, Cloud &amp; Modernization</h3>
+              <p>Resilient backend services, third-party payment &amp; ERP integrations, and upgrading legacy systems into maintainable cloud software.</p>
+            </div>
+            <ul class="se-pillar-list">
+              <li>REST &amp; GraphQL API Gateways</li>
+              <li>Payment Gateway &amp; Webhook Flows</li>
+              <li>Database &amp; Cloud Migration</li>
+              <li>Automated Backups &amp; Monitoring</li>
+              <li>Long-Term Maintenance &amp; Scaling</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="se-standards-bar">
+          <div class="se-standard-item">
+            <strong>Architecture First</strong>
+            <span>Structured system &amp; data design</span>
+          </div>
+          <div class="se-standard-item">
+            <strong>Clean Codebases</strong>
+            <span>Maintainable &amp; peer-reviewed</span>
+          </div>
+          <div class="se-standard-item">
+            <strong>Security by Design</strong>
+            <span>Scoped permissions &amp; encryption</span>
+          </div>
+          <div class="se-standard-item">
+            <strong>End-to-End Ownership</strong>
+            <span>Design, build, launch &amp; support</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">05</div>
+    </article>
+
+    <!-- ==================== PAGE 06: STALIGHT CAMPUS ERP ==================== -->
+    <article class="sheet light-page" id="slide-6" data-page="6">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <div class="spotlight-grid reverse">
+          <div class="editorial-col">
+            <div class="brochure-eyebrow">Flagship Product<span class="dot">.</span></div>
+            <h2 class="brochure-title">Stalight<br />Campus ERP<span class="dot">.</span></h2>
+            <div class="editorial-body">
+              <p>
+                An end-to-end institutional operating system unifying <strong>Student Fee &amp; Semester Billing</strong>, smart assignment tracking, automated timetables, digital leave approvals, and faculty gradebooks.
+              </p>
+              <p>
+                Equipped with proprietary <strong>sub-450ms facial recognition biometrics</strong> and geofenced mobile check-ins, Campus ERP handles morning gate surges of 2,000+ concurrent students while reducing administrative overhead by <strong>over 70%</strong>.
+              </p>
+              <p>
+                Built-in <strong>NAAC A++ and NBA Outcome-Based Education (CO/PO)</strong> analytics turn semester records into audit-ready accreditation exports in one click.
+              </p>
+            </div>
+            <ul class="editorial-points">
+              <li>Automated Fee Billing &amp; Installment Ledgers</li>
+              <li>Sub-450ms Biometric &amp; Geofenced Attendance</li>
+              <li>Native iOS &amp; Android Companion Apps</li>
+            </ul>
+          </div>
+
+          <div class="product-showcase">
+            <div class="showcase-primary">
+              <img src="stalightcampus/Screenshot 2026-12-07 at 3.13.31 PM.png" alt="Stalight Campus Principal &amp; Admission Dashboard" />
+              <span class="showcase-caption-bar">Principal &amp; Admission Analytics Portal</span>
+            </div>
+            <div class="showcase-subgrid">
+              <div class="showcase-thumb">
+                <div class="showcase-thumb-media">
+                  <img src="stalightcampus/Screenshot 2026-12-07 at 3.14.42 PM.png" alt="Attendance Intelligence &amp; Records" />
+                </div>
+                <div class="showcase-thumb-label">Attendance Intelligence &amp; Records</div>
+              </div>
+              <div class="showcase-thumb">
+                <div class="showcase-thumb-media">
+                  <img src="stalightcampus/Screenshot 2026-12-07 at 3.15.26 PM.png" alt="Fees Manager &amp; Revenue Trends" />
+                </div>
+                <div class="showcase-thumb-label">Fees Manager &amp; Revenue Trends</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">06</div>
+    </article>
+
+    <!-- ==================== PAGE 07: STALIGHT SYNC AI ==================== -->
+    <article class="sheet light-page" id="slide-7" data-page="7">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <div class="spotlight-grid">
+          <div class="product-showcase">
+            <div class="showcase-primary">
+              <img src="stalgiht sync/Stalight Sync Graph Challenge Dashboard.png" alt="Stalight Sync Coding &amp; Algorithm Sandbox" />
+              <span class="showcase-caption-bar">Live Coding &amp; Algorithm Sandbox</span>
+            </div>
+            <div class="showcase-subgrid">
+              <div class="showcase-thumb">
+                <div class="showcase-thumb-media">
+                  <img src="stalgiht sync/Stalight Sync Interview Progress Dashboard.png" alt="Interview Progress &amp; Skill Growth Velocity" />
+                </div>
+                <div class="showcase-thumb-label">Skill Velocity &amp; Batch Leaderboard</div>
+              </div>
+              <div class="showcase-thumb">
+                <div class="showcase-thumb-media">
+                  <img src="stalgiht sync/Stalight Sync Admin Dashboard.png" alt="Placement Admin &amp; AI Interview Analytics" />
+                </div>
+                <div class="showcase-thumb-label">Placement Admin &amp; AI Analytics</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-col">
+            <div class="brochure-eyebrow">Cognitive AI Platform<span class="dot">.</span></div>
+            <h2 class="brochure-title">Stalight<br />Sync AI<span class="dot">.</span></h2>
+            <div class="editorial-body">
+              <p>
+                <strong>Stalight Sync AI</strong> is our unified <strong>Coding &amp; SQL practice, AI interview, and job placement platform</strong>—built to turn daily technical preparation into measurable career outcomes.
+              </p>
+              <p>
+                Students and candidates sharpen algorithms and database querying in interactive sandboxes, complete realistic AI-powered voice mock interviews, and apply directly to curated engineering job opportunities.
+              </p>
+              <p>
+                For campus placement cells and recruiters, Sync AI delivers real-time skill velocity analytics, batch leaderboards, and interview-ready candidate shortlists in one workspace.
+              </p>
+            </div>
+            <ul class="editorial-points">
+              <li>Coding &amp; SQL Practice Sandboxes</li>
+              <li>AI-Powered Voice Mock Interviews</li>
+              <li>Curated Jobs &amp; Placement Readiness</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">07</div>
+    </article>
+
+    <!-- ==================== PAGE 08: STALIGHT ACADEMY & GROWTH ==================== -->
+    <article class="sheet light-page" id="slide-8" data-page="8">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <div class="spotlight-grid reverse">
+          <div class="editorial-col">
+            <div class="brochure-eyebrow">Capacity &amp; Growth<span class="dot">.</span></div>
+            <h2 class="brochure-title">Academy &amp;<br />Growth<span class="dot">.</span></h2>
+            <div class="editorial-body">
+              <p>
+                <strong>Stalight Academy</strong> bridges academic curricula and production engineering through <strong>16-week full-stack bootcamps</strong>, Cloud &amp; DevOps cohorts, System Design &amp; DSA mastery, and AI-evaluated mock interviews.
+              </p>
+              <p>
+                Complementing our engineering arm, our <strong>Growth &amp; Digital Marketing</strong> practice empowers institutions and SaaS brands with technical SEO, conversion funnels, and measurable student &amp; enterprise acquisition.
+              </p>
+              <p>
+                Together, we build both the technology platforms and the skilled talent pipelines that power modern organizations.
+              </p>
+            </div>
+            <ul class="editorial-points">
+              <li>16-Week Production Engineering Bootcamps</li>
+              <li>Live Deployment &amp; Mock Interview Training</li>
+              <li>Technical SEO &amp; Performance Growth</li>
+            </ul>
+          </div>
+
+          <div class="stepped-frame">
+            <div class="stepped-clip mirror">
+              <img src="profile_assets/carrier1.jpg" alt="Stalight Academy & Career Training" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-ribbon">08</div>
+    </article>
+
+    <!-- ==================== PAGE 09: HOW WE WORK ==================== -->
+    <article class="sheet light-page" id="slide-9" data-page="9">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
+
+      <div class="brochure-inner">
+        <h2 class="brochure-title">How We Work<span class="dot">.</span></h2>
+        <p class="brochure-lead" style="margin-bottom: 16px;">
+          A structured, transparent delivery roadmap designed to take your product, campus platform, or growth initiative from initial scoping to reliable production.
+        </p>
+
+        <div class="roadmap-stage">
+          <div class="roadmap-track-wrap">
+            <div class="roadmap-rail"></div>
+
+            <div class="roadmap-step s1">
+              <div class="roadmap-node-row">
+                <div class="roadmap-node">01</div>
+                <div class="roadmap-step-arrow">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </div>
+              </div>
+              <div class="roadmap-card">
+                <span class="roadmap-watermark">01</span>
+                <span class="roadmap-phase-tag">Phase 01</span>
+                <h3>Discovery &amp; Alignment</h3>
+                <p>We map business goals, user journeys, and operational workflows to lock in a clear execution plan.</p>
+                <ul class="roadmap-points">
+                  <li>Requirement Workshops</li>
+                  <li>Workflow &amp; Gap Mapping</li>
+                  <li>Milestone Blueprint</li>
+                  <li>Delivery Timeline Sign-off</li>
                 </ul>
               </div>
-              <div>
-                <div class="service-kpi-pill">Sub-Second API Response (<120ms)</div>
-                <div class="service-tech-badges">
-                  <span class="tech-pill">TypeScript</span>
-                  <span class="tech-pill">React 19</span>
-                  <span class="tech-pill">Next.js</span>
-                  <span class="tech-pill">PostgreSQL</span>
+            </div>
+
+            <div class="roadmap-step s2">
+              <div class="roadmap-node-row">
+                <div class="roadmap-node">02</div>
+                <div class="roadmap-step-arrow">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </div>
               </div>
-            </div>
-          </div>
-
-          <!-- Card 2: Career Training -->
-          <div class="service-premier-card">
-            <div class="service-premier-media">
-              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80" onerror="this.src='profile_assets/carrier2.jpg'" alt="Career Training">
-            </div>
-            <div class="service-floating-icon">
-              &#127891;
-            </div>
-            <div class="service-premier-body">
-              <div>
-                <div class="service-premier-title">Career Training</div>
-                <p class="service-premier-desc">Empowering workforces and academic institutions with industry-leading technical training and advanced capability building.</p>
-                <ul class="service-premier-bullets">
-                  <li>16-Week intensive Full-Stack engineering bootcamps</li>
-                  <li>Cloud Architecture, DevOps &amp; CI/CD pipelines</li>
-                  <li>Curated DSA &amp; system design masterclasses</li>
+              <div class="roadmap-card">
+                <span class="roadmap-watermark">02</span>
+                <span class="roadmap-phase-tag">Phase 02</span>
+                <h3>Architecture &amp; Design</h3>
+                <p>We craft intuitive UI/UX prototypes alongside scalable cloud architecture and security controls.</p>
+                <ul class="roadmap-points">
+                  <li>Interactive Prototypes</li>
+                  <li>System &amp; Data Design</li>
+                  <li>Role-Based Access Model</li>
+                  <li>API &amp; Integration Spec</li>
                 </ul>
               </div>
-              <div>
-                <div class="service-kpi-pill">88% Verified Placement Rate</div>
-                <div class="service-tech-badges">
-                  <span class="tech-pill">Bootcamps</span>
-                  <span class="tech-pill">DevOps</span>
-                  <span class="tech-pill">DSA</span>
-                  <span class="tech-pill">Placement</span>
+            </div>
+
+            <div class="roadmap-step s3">
+              <div class="roadmap-node-row">
+                <div class="roadmap-node">03</div>
+                <div class="roadmap-step-arrow">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </div>
               </div>
-            </div>
-          </div>
-
-          <!-- Card 3: IT Services -->
-          <div class="service-premier-card">
-            <div class="service-premier-media">
-              <img src="profile_assets/it services.jpg" alt="IT Services">
-            </div>
-            <div class="service-floating-icon">
-              &#9881;
-            </div>
-            <div class="service-premier-body">
-              <div>
-                <div class="service-premier-title">IT Services</div>
-                <p class="service-premier-desc">Delivering comprehensive managed IT operations, secure web services, and seamless infrastructure optimization.</p>
-                <ul class="service-premier-bullets">
-                  <li>Managed cloud hosting on AWS, GCP &amp; Azure</li>
-                  <li>Docker containerization &amp; Kubernetes cluster scaling</li>
-                  <li>24/7 reliability monitoring, SOC-2 &amp; ISO compliance</li>
+              <div class="roadmap-card">
+                <span class="roadmap-watermark">03</span>
+                <span class="roadmap-phase-tag">Phase 03</span>
+                <h3>Build &amp; Testing</h3>
+                <p>Iterative sprint delivery with automated testing, peer reviews, and weekly stakeholder demos.</p>
+                <ul class="roadmap-points">
+                  <li>Weekly Sprint Demos</li>
+                  <li>Automated Quality Gates</li>
+                  <li>Security &amp; Load Testing</li>
+                  <li>Staging Validation</li>
                 </ul>
               </div>
-              <div>
-                <div class="service-kpi-pill">99.98% SLA & Zero Breaches</div>
-                <div class="service-tech-badges">
-                  <span class="tech-pill">AWS</span>
-                  <span class="tech-pill">Kubernetes</span>
-                  <span class="tech-pill">Docker</span>
-                  <span class="tech-pill">Terraform</span>
-                </div>
-              </div>
             </div>
-          </div>
 
-          <!-- Card 4: Growth & Marketing -->
-          <div class="service-premier-card">
-            <div class="service-premier-media">
-              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" onerror="this.src='profile_assets/office.jpeg'" alt="Growth & Marketing">
-            </div>
-            <div class="service-floating-icon">
-              &#128640;
-            </div>
-            <div class="service-premier-body">
-              <div>
-                <div class="service-premier-title">Growth &amp; Marketing</div>
-                <p class="service-premier-desc">Delivering high-intent B2B lead generation, account-based marketing (ABM), and scalable outbound pipeline architecture.</p>
-                <ul class="service-premier-bullets">
-                  <li>B2B Lead Gen &amp; verified C-suite contact discovery</li>
-                  <li>Account-Based Marketing (ABM) stakeholder penetration</li>
-                  <li>CRM workflow sync, attribution &amp; pipeline analytics</li>
+            <div class="roadmap-step s4">
+              <div class="roadmap-node-row">
+                <div class="roadmap-node">04</div>
+              </div>
+              <div class="roadmap-card">
+                <span class="roadmap-watermark">04</span>
+                <span class="roadmap-phase-tag">Phase 04</span>
+                <h3>Launch &amp; Support</h3>
+                <p>Smooth cloud rollout, team onboarding, proactive monitoring, and continuous feature growth.</p>
+                <ul class="roadmap-points">
+                  <li>Zero-Downtime Rollout</li>
+                  <li>Team &amp; Faculty Onboarding</li>
+                  <li>24/7 Cloud Monitoring</li>
+                  <li>Continuous Enhancements</li>
                 </ul>
               </div>
-              <div>
-                <div class="service-kpi-pill">3.8x Qualified Pipeline Multiplier</div>
-                <div class="service-tech-badges">
-                  <span class="tech-pill">B2B Lead Gen</span>
-                  <span class="tech-pill">ABM</span>
-                  <span class="tech-pill">Pipeline</span>
-                  <span class="tech-pill">CRM Sync</span>
-                </div>
-              </div>
+            </div>
+          </div>
+
+          <div class="working-banner">
+            <div class="working-pillar">
+              <h4>Weekly Sprint Visibility</h4>
+              <p>Live progress demos, shared milestone tracking, and clear timelines with zero guesswork.</p>
+            </div>
+            <div class="working-pillar">
+              <h4>Dedicated Ownership</h4>
+              <p>Direct collaboration with engineering and product leads from kickoff through production scale.</p>
+            </div>
+            <div class="working-pillar">
+              <h4>Production Reliability</h4>
+              <p>Security-first cloud foundations built for high availability and seamless future integrations.</p>
             </div>
           </div>
         </div>
-
-        <div class="services-bottom-ribbon">
-          <div><strong>ENTERPRISE DELIVERY GUARANTEE:</strong> Dedicated Solution Architects &bull; Two-Week Agile Sprints &bull; 99.98% Uptime SLA</div>
-          <div><strong>100% INTELLECTUAL PROPERTY TRANSFERRED</strong></div>
-        </div>
       </div>
 
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Core IT Services &amp; Enterprise Offerings</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 03</span>
-          <span class="footer-page-pill">03 / 10</span>
-        </div>
-      </footer>
+      <div class="page-ribbon">09</div>
     </article>
 
-    <!-- SLIDE 4: ACADEMIC EXCELLENCE: STALIGHT CAMPUS ERP (TIGHT SNUG CARDS - ZERO BLANK SPACE) -->
-    <article class="sheet" id="slide-4" data-page="4">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">ACADEMIC EXCELLENCE: <span class="grad">STALIGHT CAMPUS ERP</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
+    <!-- ==================== PAGE 10: WORK WITH US ==================== -->
+    <article class="sheet light-page" id="slide-10" data-page="10">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
 
-      <div class="sheet-content">
-        <div class="campus-grid">
-          <!-- Card 1: Assignments Dashboard -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#129504;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Assignments Dashboard</div>
-                <div class="campus-card-caption">Smart Assignment Tracking &amp; Submission</div>
+      <div class="brochure-inner">
+        <h2 class="brochure-title">Work with us<span class="dot">.</span></h2>
+
+        <div class="spotlight-grid reverse">
+          <div class="engage-list">
+            <div class="engage-item">
+              <div class="index-badge">01</div>
+              <div class="engage-text">
+                <h3>Campus &amp; Institutional Licensing</h3>
+                <p>Full-campus rollout of Stalight Campus ERP and Sync AI with on-campus onboarding engineers, faculty training workshops, and biometric hardware integration.</p>
               </div>
             </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/nebulaai.png" alt="Smart Assignment Tracking &amp; Submission System">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Real-time digital assignment tracking &amp; overdue alerts</li>
-              <li>Multi-file grading console with automated rubric feedback</li>
-              <li>Seamless faculty-student submission workflows</li>
-            </ul>
-          </div>
 
-          <!-- Card 2: Fee Management -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128179;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Fee Management</div>
-                <div class="campus-card-caption">Smart Student Fee &amp; Semester Billing</div>
+            <div class="engage-item">
+              <div class="index-badge">02</div>
+              <div class="engage-text">
+                <h3>Dedicated Engineering Pods</h3>
+                <p>Embed full-stack, mobile, Cloud/DevOps, or AI engineers directly into your product roadmap with predictable monthly retainers and sprint transparency.</p>
               </div>
             </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.39.36 AM.png" alt="Smart Student Fee Management &amp; Billing">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Customizable installment breakdowns &amp; fine logic</li>
-              <li>Integrated payment gateway auto-reconciliation</li>
-              <li>Defalcation elimination with verifiable receipts</li>
-            </ul>
-          </div>
 
-          <!-- Card 3: Attendance System -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128065;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Attendance System</div>
-                <div class="campus-card-caption">AI-Powered Facial Recognition Scanning</div>
+            <div class="engage-item">
+              <div class="index-badge">03</div>
+              <div class="engage-text">
+                <h3>Project-Based Delivery</h3>
+                <p>Scoped discovery, rapid proof-of-concept prototypes, and fixed-milestone enterprise software builds backed by our 99.98% production SLA.</p>
               </div>
             </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/facerecogn.jpg" alt="AI-Powered Facial Recognition">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Sub-second multi-student facial scanning (<450ms)</li>
-              <li>Anti-proxy GPS-geofenced mobile check-ins</li>
-              <li>Instant parent SMS notification on unexcused absence</li>
-            </ul>
           </div>
 
-          <!-- Card 4: Leave Workflows -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128100;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Leave Workflows</div>
-                <div class="campus-card-caption">Multi-Level Institutional Approvals</div>
-              </div>
-            </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/leavereqimage.png" alt="Multi-Level Institutional Leave Approvals">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Hierarchical approvals (Mentor &rarr; HOD &rarr; Principal)</li>
-              <li>Medical &amp; duty-leave document attachment verification</li>
-              <li>Real-time push notifications on status change</li>
-            </ul>
-          </div>
-
-          <!-- Card 5: Academic Results -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128202;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Academic Results</div>
-                <div class="campus-card-caption">Gradebook Analytics &amp; CO/PO Outcome</div>
-              </div>
-            </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/results.png" alt="Detailed Gradebook Performance Analysis">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Automated SGPA &amp; CGPA calculation algorithms</li>
-              <li>Tamper-proof verifiable digital marksheets</li>
-              <li>At-risk student diagnostic charts &amp; grade analytics</li>
-            </ul>
-          </div>
-
-          <!-- Card 6: Student Profiling -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128241;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Student Profiling</div>
-                <div class="campus-card-caption">Instant Mobile Profiles (iOS &amp; Android)</div>
-              </div>
-            </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/mobileloginpage.jpeg" alt="Complete Student Profiles - Mobile App">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>360° student identity profile accessible on mobile</li>
-              <li>Biometric digital ID card generation &amp; credentials</li>
-              <li>Offline syllabus, attendance &amp; notice caching</li>
-            </ul>
-          </div>
-
-          <!-- Card 7: Institutional Analytics -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128200;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Institutional Analytics</div>
-                <div class="campus-card-caption">Master Command Center Admin Dashboard</div>
-              </div>
-            </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/princydah.png" alt="Master Command Center Admin Dashboard">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>High-level administrative reporting &amp; cohort readiness</li>
-              <li>Faculty workload balancing &amp; substitute tracking</li>
-              <li>One-click documentation export for NAAC A++</li>
-            </ul>
-          </div>
-
-          <!-- Card 8: Secure Portal Gateway -->
-          <div class="campus-card">
-            <div class="campus-card-header">
-              <div class="campus-icon-wrap">&#128274;</div>
-              <div class="campus-card-title-group">
-                <div class="campus-card-title">Secure Portal Gateway</div>
-                <div class="campus-card-caption">Role-Based Secure Login Gateway</div>
-              </div>
-            </div>
-            <div class="campus-image-container">
-              <img src="profile_assets/loginpagedesktop.png" alt="Role-Based Secure Portal Login Gateway">
-            </div>
-            <ul class="campus-card-bullets">
-              <li>Enterprise authentication with granular role filtering</li>
-              <li>Multi-stakeholder portals (Student, Faculty, Admin, Parent)</li>
-              <li>Full data sovereignty &amp; ISO 27001 encryption</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- COMPLIANCE & APP STORE ECOSYSTEM (Zero Blank Space) -->
-        <div class="campus-compliance-bar">
-          <div class="compliance-badge">
-            <img src="profile_assets/NAAC_LOGO.png" alt="NAAC Accreditation">
-            <div class="compliance-text">
-              <strong>NAAC A++ Alignment</strong>
-              <span>CO/PO Outcome Framework</span>
-            </div>
-          </div>
-          <div class="compliance-badge">
-            <img src="profile_assets/images (2).jpg" alt="NBA Quality Framework">
-            <div class="compliance-text">
-              <strong>NBA Quality Ready</strong>
-              <span>Criteria Mapping &amp; Audits</span>
-            </div>
-          </div>
-          <div class="compliance-badge">
-            <img src="profile_assets/playstore.png" alt="Google Play Store">
-            <div class="compliance-text">
-              <strong>Google Play Store</strong>
-              <span>Verified Android App (4.8 Rating)</span>
-            </div>
-          </div>
-          <div class="compliance-badge">
-            <img src="profile_assets/apple-store-icon.png" alt="Apple App Store">
-            <div class="compliance-text">
-              <strong>Apple App Store</strong>
-              <span>Certified iOS Native App</span>
+          <div class="stepped-frame">
+            <div class="stepped-clip mirror">
+              <img src="profile_assets/office_reception.jpg" alt="Stalight Software Engineering Studio" />
             </div>
           </div>
         </div>
       </div>
 
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Proprietary Product: Stalight Campus ERP</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 04</span>
-          <span class="footer-page-pill">04 / 10</span>
-        </div>
-      </footer>
+      <div class="page-ribbon">10</div>
     </article>
 
-    <!-- SLIDE 5: COGNITIVE TECH: STALIGHT SYNC AI PLATFORM -->
-    <article class="sheet" id="slide-5" data-page="5">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">COGNITIVE TECH: <span class="grad">STALIGHT SYNC AI PLATFORM</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
+    <!-- ==================== PAGE 11: TRUSTED BY & HUBS ==================== -->
+    <article class="sheet light-page" id="slide-11" data-page="11">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
 
-      <div class="sheet-content">
-        <div class="sync-grid">
-          <!-- Sync Card 1 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.42.35 AM.png" alt="NEURA Voice AI Mock Interviews">
-            </div>
-            <div class="sync-card-title">NEURA Voice AI Mock Interviews</div>
-            <p class="sync-card-desc">Conversational LLM-driven mock interviews simulating Fortune 500 tech hiring. Evaluates tone, speech sentiment, technical precision, and system architecture logic in real-time.</p>
-          </div>
+      <div class="brochure-inner">
+        <h2 class="brochure-title">Trusted By<span class="dot">.</span></h2>
+        <p class="brochure-lead" style="margin-bottom: 16px;">
+          Long-term institutional and enterprise technology partnerships across higher education, healthcare, digital media, and manufacturing.
+        </p>
 
-          <!-- Sync Card 2 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.41.25 AM.png" alt="Multi-Language Cloud IDE">
-            </div>
-            <div class="sync-card-title">Multi-Language Cloud IDE</div>
-            <p class="sync-card-desc">Zero-setup browser development environment for Python, Java, C++, Go, and SQL. Instant sandbox execution with live syntax highlighting, memory profiling, and edge test execution.</p>
+        <div class="clients-brochure-grid">
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/amclogo.png" alt="AMC Institutions" /></div>
+            <h4>AMC Institutions</h4>
+            <span>Engineering Campus</span>
+            <p>Full Campus ERP &amp; Sync AI placement suite for 6,000+ students.</p>
           </div>
-
-          <!-- Sync Card 3 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.40.57 AM.png" alt="AI Proctoring & Anti-Cheat Suite">
-            </div>
-            <div class="sync-card-title">AI Proctoring &amp; Anti-Cheat</div>
-            <p class="sync-card-desc">Multi-screen detection, tab-switch restrictions, background speech flags, and real-time gaze tracking for high-stakes campus recruitment tests and university coding exams.</p>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/cityenginerring.jpg" alt="City Engineering College" /></div>
+            <h4>City Engineering College</h4>
+            <span>Autonomous College</span>
+            <p>Outcome-based tracking, timetables, and digital gradebooks.</p>
+          </div>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/tontadarya.gif" alt="TCE Hubballi-Gadag" /></div>
+            <h4>TCE Hubballi-Gadag</h4>
+            <span>Anchor Partner</span>
+            <p>Digital fee ledgers and biometric gate attendance rollout.</p>
+          </div>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/dwinethra.jpg" alt="Dwi Nethra Eye Hospital" /></div>
+            <h4>Dwi Nethra Eye Hospital</h4>
+            <span>Healthcare Client</span>
+            <p>Custom clinical EMR, patient scheduling, and tele-consultation.</p>
           </div>
 
-          <!-- Sync Card 4 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.43.37 AM.png" alt="Automated Test Suite Grader">
-            </div>
-            <div class="sync-card-title">Automated Test Suite Grader</div>
-            <p class="sync-card-desc">Evaluates algorithmic code submissions against rigorous edge cases, time complexity (Big-O) constraints, memory footprints, and enterprise clean-code standards automatically.</p>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/gleamatorlogo.jpg" alt="Gleamator Technologies" /></div>
+            <h4>Gleamator Technologies</h4>
+            <span>Software Solutions</span>
+            <p>Cloud-native SaaS architecture and high-throughput microservices.</p>
           </div>
-
-          <!-- Sync Card 5 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.43.58 AM.png" alt="Placement Command & Cohort Analytics">
-            </div>
-            <div class="sync-card-title">Placement Command Hub</div>
-            <p class="sync-card-desc">Empowers institutional placement officers with real-time student cohort readiness heatmaps, recruiter shortlisting filters, skill gap identification, and automated drive scheduling.</p>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/vyomaa.png" alt="Vyomaa Media Network" /></div>
+            <h4>Vyomaa Media Network</h4>
+            <span>Digital Media</span>
+            <p>High-velocity streaming delivery and scalable campaign infrastructure.</p>
           </div>
-
-          <!-- Sync Card 6 -->
-          <div class="sync-card">
-            <div class="sync-card-media">
-              <img src="profile_assets/Screenshot 2026-05-23 at 10.44.06 AM.png" alt="5,000+ Curated DSA Question Bank">
-            </div>
-            <div class="sync-card-title">5,000+ Curated DSA Problems</div>
-            <p class="sync-card-desc">Comprehensive question repository curated by top industry architects, spanning Data Structures, Algorithms, System Design, and Full Stack enterprise scenarios.</p>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/surya.png" alt="Surya Enterprises" /></div>
+            <h4>Surya Enterprises</h4>
+            <span>Manufacturing</span>
+            <p>Enterprise operations ledgers, supply tracking, and reporting.</p>
+          </div>
+          <div class="client-tile">
+            <div class="client-tile-logo"><img src="profile_assets/eduforcarrier.png" alt="Eduforcareer" /></div>
+            <h4>Eduforcareer</h4>
+            <span>Workforce Partner</span>
+            <p>Technical bootcamps, placement drives, and corporate talent pipelines.</p>
           </div>
         </div>
       </div>
 
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Proprietary Product: Stalight Sync AI Platform</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 05</span>
-          <span class="footer-page-pill">05 / 10</span>
-        </div>
-      </footer>
+      <div class="page-ribbon">11</div>
     </article>
 
-    <!-- SLIDE 6: CAPACITY BUILDING: STALIGHT ACADEMY (ZERO BLANK SPACE) -->
-    <article class="sheet" id="slide-6" data-page="6">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">CAPACITY BUILDING: <span class="grad">STALIGHT ACADEMY</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
+    <!-- ==================== PAGE 12: CONNECT WITH US ==================== -->
+    <article class="sheet light-page" id="slide-12" data-page="12">
+      <div class="edge-brand">
+        <img src="profile_assets/stalightlogo.png" alt="Stalight Logo" />
+        <span class="edge-brand-text">stalight</span>
+      </div>
 
-      <div class="sheet-content">
-        <div class="academy-grid">
-          <!-- Col 1: Core Accredited Tracks -->
-          <div class="academy-col">
-            <div class="academy-col-header">
-              <span>&#127891;</span> Core Accredited Diploma Tracks
+      <div class="brochure-inner" style="justify-content: center;">
+        <h2 class="brochure-title" style="font-size: 64px; margin-bottom: 12px;">Connect<br />With Us<span class="dot">.</span></h2>
+        <p class="brochure-lead" style="margin-bottom: 18px;">
+          Partner with Stalight Technologies to modernize your campus operations, deploy AI-driven technical assessments, or scale enterprise cloud systems.
+        </p>
+
+        <div class="connect-grid">
+          <a class="connect-item" href="https://wa.me/917349551102" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
             </div>
-
-            <div class="track-card">
-              <div class="track-title-row">
-                <div class="track-title">Full Stack Enterprise Dev</div>
-                <div class="track-badge">16 WEEKS</div>
-              </div>
-              <p class="track-desc">Intensive mastery of TypeScript, React 19, Node.js, Next.js, and cloud database architecture with hands-on production microservices and live deployment.</p>
-              <div class="service-tech-badges">
-                <span class="tech-pill">React 19</span>
-                <span class="tech-pill">Next.js</span>
-                <span class="tech-pill">Node.js</span>
-                <span class="tech-pill">PostgreSQL</span>
-              </div>
+            <div class="connect-meta">
+              <small>WhatsApp</small>
+              <span>+91 73495 51102</span>
             </div>
+          </a>
 
-            <div class="track-card alt">
-              <div class="track-title-row">
-                <div class="track-title">Cloud Architecture &amp; DevOps</div>
-                <div class="track-badge">14 WEEKS</div>
-              </div>
-              <p class="track-desc">Docker containerization, Kubernetes cluster orchestration, Terraform infrastructure as code, automated CI/CD pipelines, and multi-cloud reliability management.</p>
-              <div class="service-tech-badges">
-                <span class="tech-pill">AWS</span>
-                <span class="tech-pill">Docker</span>
-                <span class="tech-pill">Kubernetes</span>
-                <span class="tech-pill">CI/CD</span>
-              </div>
+          <a class="connect-item" href="tel:+918660144040">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
             </div>
-
-            <div style="background: #F8FAFC; border: 1px dashed #CBD5E1; border-radius: 8px; padding: 12px 16px;">
-              <div style="font-size: 11.5px; font-weight: 800; color: var(--magenta-600); text-transform: uppercase; margin-bottom: 4px;">TRAINING COHORTS &bull; FOUNDATION TO SCALE</div>
-              <div style="font-size: 12.5px; color: var(--navy-800); line-height: 1.4;">Foundation (DSA &amp; System Design) &bull; Advanced (Enterprise Scale Microservices) &bull; Corporate Finishing School</div>
+            <div class="connect-meta">
+              <small>Mobile (Call)</small>
+              <span>+91 86601 44040</span>
             </div>
-          </div>
+          </a>
 
-          <!-- Col 2: Specialised Advanced Modules (2x2 Grid) -->
-          <div class="academy-col">
-            <div class="academy-col-header">
-              <span>&#9733;</span> Specialised Advanced Industry Modules
+          <a class="connect-item" href="mailto:contact@stalight.in">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
-
-            <div class="modules-2x2">
-              <!-- Module 1 -->
-              <div class="module-card">
-                <div class="module-header">
-                  <div class="module-icon">AI</div>
-                  <div class="module-name">Generative AI &amp; LLM Systems</div>
-                </div>
-                <p class="module-desc">Prompt engineering, LangChain, vector databases (Pinecone), and RAG pipelines for autonomous enterprise agents.</p>
-                <div class="module-tags">
-                  <span class="module-tag">LangChain</span>
-                  <span class="module-tag">RAG</span>
-                  <span class="module-tag">Vector DB</span>
-                </div>
-              </div>
-
-              <!-- Module 2 -->
-              <div class="module-card">
-                <div class="module-header">
-                  <div class="module-icon">CY</div>
-                  <div class="module-name">Cybersecurity &amp; PenTesting</div>
-                </div>
-                <p class="module-desc">OWASP Top 10 mitigation, vulnerability scanning, network packet analysis, and ethical penetration testing protocols.</p>
-                <div class="module-tags">
-                  <span class="module-tag">OWASP</span>
-                  <span class="module-tag">Kali</span>
-                  <span class="module-tag">TLS 1.3</span>
-                </div>
-              </div>
-
-              <!-- Module 3 -->
-              <div class="module-card">
-                <div class="module-header">
-                  <div class="module-icon">DE</div>
-                  <div class="module-name">Data Engineering &amp; Analytics</div>
-                </div>
-                <p class="module-desc">Apache Kafka streaming, real-time ETL pipelines, Snowflake data warehousing, and automated BI reporting dashboards.</p>
-                <div class="module-tags">
-                  <span class="module-tag">Kafka</span>
-                  <span class="module-tag">Spark</span>
-                  <span class="module-tag">Snowflake</span>
-                </div>
-              </div>
-
-              <!-- Module 4 -->
-              <div class="module-card">
-                <div class="module-header">
-                  <div class="module-icon">MB</div>
-                  <div class="module-name">Enterprise Mobile Engineering</div>
-                </div>
-                <p class="module-desc">React Native and Flutter architecture, native device API bridging, offline-first syncing, and biometric authentication.</p>
-                <div class="module-tags">
-                  <span class="module-tag">React Native</span>
-                  <span class="module-tag">Flutter</span>
-                  <span class="module-tag">iOS/Android</span>
-                </div>
-              </div>
+            <div class="connect-meta">
+              <small>Email</small>
+              <span>contact@stalight.in</span>
             </div>
-          </div>
-        </div>
+          </a>
 
-        <div class="academy-bottom-bar">
-          <div><strong>ACADEMY IMPACT:</strong> 1,200+ Engineers Trained &bull; 88% Corporate Placement Rate &bull; 40+ Hiring Partners</div>
-          <div><strong>NBA &amp; NAAC ACCREDITED SKILL DEVELOPMENT OUTCOMES</strong></div>
+          <a class="connect-item" href="https://www.stalight.in" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div class="connect-meta">
+              <small>Website</small>
+              <span>www.stalight.in</span>
+            </div>
+          </a>
+
+          <a class="connect-item" href="https://www.linkedin.com/company/stalight-technologies-pvt-ltd/about/?viewAsMember=true" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="connect-meta">
+              <small>LinkedIn</small>
+              <span>linkedin.com/company/stalight-technologies-pvt-ltd</span>
+            </div>
+          </a>
+
+          <a class="connect-item" href="https://www.instagram.com/stalight_technologies?igsh=MTB2M3BtemJhcWt2dQ==" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <div class="connect-meta">
+              <small>Instagram</small>
+              <span>@stalight_technologies</span>
+            </div>
+          </a>
+
+          <a class="connect-item" href="https://www.facebook.com/share/1CJ1p7NPn8/" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </div>
+            <div class="connect-meta">
+              <small>Facebook</small>
+              <span>facebook.com/stalight-technologies</span>
+            </div>
+          </a>
+
+          <a class="connect-item" href="https://maps.google.com/?q=No.+129,+1st+Block,+Dr.+Rajkumar+Road,+Rajajinagar,+Bengaluru+560010" target="_blank" rel="noopener noreferrer">
+            <div class="connect-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="connect-meta">
+              <small>Registered Office</small>
+              <span>No. 129, 1st Block, Dr. Rajkumar Road, Rajajinagar, Bengaluru &ndash; 560010</span>
+            </div>
+          </a>
         </div>
       </div>
 
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Technical Workforce Capacity Building</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 06</span>
-          <span class="footer-page-pill">06 / 10</span>
-        </div>
-      </footer>
-    </article>
-
-    <!-- SLIDE 7: DOMAIN & INDUSTRY VERTICALS (DEDICATED SLIDE) -->
-    <article class="sheet" id="slide-7" data-page="7">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">DOMAIN VERTICALS: <span class="grad">ENTERPRISE &amp; SECTOR APPLICATIONS</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
-
-      <div class="sheet-content">
-        <div class="verticals-grid">
-          <!-- Vertical 1 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#127891;</span> Higher Education &amp; Universities
-            </div>
-            <p class="vertical-desc">Comprehensive digital transformation for autonomous universities, engineering colleges, and multi-campus institutions.</p>
-            <ul class="vertical-features">
-              <li>End-to-end Campus ERP &amp; mobile student apps</li>
-              <li>NAAC A++ &amp; NBA accreditation compliance mapping</li>
-              <li>Automated placement cell command centers</li>
-            </ul>
-          </div>
-
-          <!-- Vertical 2 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#9729;</span> Enterprise SaaS &amp; Cloud Tech
-            </div>
-            <p class="vertical-desc">Bespoke cloud architecture, microservices re-engineering, and high-concurrency platforms for global software companies.</p>
-            <ul class="vertical-features">
-              <li>High-velocity API backends &amp; microservices</li>
-              <li>Zero-downtime database migrations &amp; Redis caching</li>
-              <li>Multi-tenant enterprise access control (RBAC)</li>
-            </ul>
-          </div>
-
-          <!-- Vertical 3 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#127963;</span> Government &amp; Public Sector
-            </div>
-            <p class="vertical-desc">Secure citizen-facing digital portals, automated biometric verification, and institutional skill development programs.</p>
-            <ul class="vertical-features">
-              <li>Facial recognition attendance with strict Indian data privacy</li>
-              <li>Large-scale public examination proctoring portals</li>
-              <li>Multi-lingual administrative dashboards</li>
-            </ul>
-          </div>
-
-          <!-- Vertical 4 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#9877;</span> Healthcare &amp; MedTech
-            </div>
-            <p class="vertical-desc">HIPAA-compliant hospital management systems, appointment scheduling, and secure digital clinical records.</p>
-            <ul class="vertical-features">
-              <li>Telemedicine platforms with encrypted video consultations</li>
-              <li>Automated patient electronic medical records (EMR)</li>
-              <li>Diagnostic reporting with QR-code verifiable lab tests</li>
-            </ul>
-          </div>
-
-          <!-- Vertical 5 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#128176;</span> Banking &amp; FinTech
-            </div>
-            <p class="vertical-desc">Secure transactional architectures, automated reconciliation ledgers, and institutional payment workflows.</p>
-            <ul class="vertical-features">
-              <li>High-security payment gateway reconciliations</li>
-              <li>Automated installment fee ledgers &amp; fine calculations</li>
-              <li>Cryptographically verifiable digital receipts</li>
-            </ul>
-          </div>
-
-          <!-- Vertical 6 -->
-          <div class="vertical-card">
-            <div class="vertical-badge">
-              <span>&#128666;</span> Logistics &amp; Transport Telematics
-            </div>
-            <p class="vertical-desc">Real-time GPS fleet tracking, intelligent routing algorithms, and automated transport safety alerts.</p>
-            <ul class="vertical-features">
-              <li>Real-time vehicle GPS coordinates &amp; route analytics</li>
-              <li>Geofence-triggered notifications for parents &amp; managers</li>
-              <li>Driver performance &amp; speed threshold telematics</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="vertical-bottom-ribbon">
-          <div><strong>CROSS-INDUSTRY SCALABILITY:</strong> Modular API Architecture &bull; SOC-2 &amp; ISO-27001 Ready &bull; Sub-Second Response Times</div>
-          <div><strong>DEPLOYED ACROSS 15+ ENTERPRISE &amp; CAMPUS CLIENTS</strong></div>
-        </div>
-      </div>
-
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Domain &amp; Industry Verticals</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 07</span>
-          <span class="footer-page-pill">07 / 10</span>
-        </div>
-      </footer>
-    </article>
-
-    <!-- SLIDE 8: REGIONAL & GLOBAL PRESENCE -->
-    <article class="sheet" id="slide-8" data-page="8">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">REGIONAL &amp; <span class="grad">GLOBAL PRESENCE</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
-
-      <div class="sheet-content">
-        <div class="presence-grid">
-          <!-- Col 1: Corridors & Hubs -->
-          <div class="presence-map-col">
-            <div style="font-family: var(--font-heading); font-size: 16.5px; font-weight: 800; color: var(--navy-900); text-transform: uppercase;">
-              Active Technology Corridors
-            </div>
-            <p style="font-size: 13.5px; color: var(--text-body); line-height: 1.5;">
-              Stalight maintains a strategic multi-city engineering presence across premier technology capitals and North Karnataka higher education centers.
-            </p>
-            <div class="hubs-list">
-              <div class="hub-badge"><span class="hub-dot"></span> HQ: Bengaluru</div>
-              <div class="hub-badge"><span class="hub-dot"></span> Hubballi-Dharwad</div>
-              <div class="hub-badge"><span class="hub-dot"></span> Gadag (TCE Hub)</div>
-              <div class="hub-badge"><span class="hub-dot"></span> Mysuru</div>
-              <div class="hub-badge"><span class="hub-dot"></span> Mangaluru</div>
-              <div class="hub-badge"><span class="hub-dot"></span> Belagavi</div>
-              <div class="hub-badge"><span class="hub-dot blue"></span> Hyderabad Node</div>
-              <div class="hub-badge"><span class="hub-dot blue"></span> Chennai Center</div>
-              <div class="hub-badge"><span class="hub-dot blue"></span> Delhi NCR</div>
-              <div class="hub-badge"><span class="hub-dot blue"></span> Singapore DC</div>
-            </div>
-            <div style="margin-top: auto; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 12px 16px;">
-              <div style="font-size: 11.5px; font-weight: 800; color: var(--magenta-600); text-transform: uppercase; margin-bottom: 4px;">RAPID ON-SITE DEPLOYMENT</div>
-              <div style="font-size: 12.5px; color: var(--navy-800); line-height: 1.4;">Dedicated on-campus technical support engineers stationed across partner campuses for 100% immediate resolution.</div>
-            </div>
-          </div>
-
-          <!-- Col 2: Hub Deep Dives -->
-          <div class="presence-right-col">
-            <div class="presence-hub-card">
-              <div class="presence-hub-title">Central Headquarters &bull; Bengaluru</div>
-              <div class="presence-hub-desc">
-                Core product engineering, advanced AI research, cloud infrastructure operations, and executive leadership housed in India&rsquo;s primary technology capital.
-              </div>
-            </div>
-
-            <div class="presence-hub-card" style="border-left-color: #EC4899;">
-              <div class="presence-hub-title">North Karnataka Regional Hubs &bull; Hubballi &amp; Gadag</div>
-              <div class="presence-hub-desc">
-                Pioneering tier-2/3 higher education digital enablement, student incubation centers, and dedicated Campus ERP support hubs serving premier regional engineering colleges.
-              </div>
-            </div>
-
-            <div class="presence-hub-card" style="border-left-color: #2563EB;">
-              <div class="presence-hub-title">Global Cloud Network &bull; Singapore &amp; AWS US-East</div>
-              <div class="presence-hub-desc">
-                Distributed edge infrastructure nodes, automated backup repositories, and low-latency CDN acceleration providing seamless global accessibility and compliance.
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Regional &amp; Global Technology Footprint</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 08</span>
-          <span class="footer-page-pill">08 / 10</span>
-        </div>
-      </footer>
-    </article>
-
-    <!-- SLIDE 9: SCALE METRICS & ACHIEVEMENTS -->
-    <article class="sheet" id="slide-9" data-page="9">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">OUR ACHIEVEMENTS &amp; <span class="grad">SCALE METRICS</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
-
-      <div class="sheet-content">
-        <div class="metrics-top-row">
-          <div class="metric-big-card">
-            <div class="metric-big-num">50,000+</div>
-            <div class="metric-big-title">Active Daily Users</div>
-            <div class="metric-big-sub">Students, professors &amp; administrators</div>
-          </div>
-          <div class="metric-big-card">
-            <div class="metric-big-num">15+</div>
-            <div class="metric-big-title">Engineering Campuses</div>
-            <div class="metric-big-sub">Full Campus ERP deployments</div>
-          </div>
-          <div class="metric-big-card">
-            <div class="metric-big-num">99.98%</div>
-            <div class="metric-big-title">Production SLA</div>
-            <div class="metric-big-sub">Zero unplanned service downtime</div>
-          </div>
-          <div class="metric-big-card">
-            <div class="metric-big-num">5M+</div>
-            <div class="metric-big-title">Code Executions</div>
-            <div class="metric-big-sub">Autonomous AI sandbox evaluations</div>
-          </div>
-        </div>
-
-        <div class="achievements-grid">
-          <div class="achievement-card">
-            <div class="achievement-header">
-              <div class="achievement-icon">&#127979;</div>
-              <div class="achievement-title">Institutional Transformation</div>
-            </div>
-            <p class="achievement-desc">
-              Reduced campus administrative overhead by over <strong>70%</strong>. Streamlined complex multi-crore fee collections with automated ledger reconciliation, eliminating defalcation and manual receipts across partner campuses.
-            </p>
-          </div>
-
-          <div class="achievement-card">
-            <div class="achievement-header">
-              <div class="achievement-icon" style="background: var(--purple-100); color: var(--purple-700);">&#9889;</div>
-              <div class="achievement-title">High-Throughput Biometrics</div>
-            </div>
-            <p class="achievement-desc">
-              Engineered proprietary facial recognition engines achieving sub-second verification (<strong>&lt;450ms</strong>) under varied lighting conditions, seamlessly handling over 2,000 concurrent students during morning gate check-in surges.
-            </p>
-          </div>
-
-          <div class="achievement-card">
-            <div class="achievement-header">
-              <div class="achievement-icon" style="background: var(--blue-100); color: var(--blue-700);">&#128640;</div>
-              <div class="achievement-title">Workforce Employability</div>
-            </div>
-            <p class="achievement-desc">
-              Stalight Sync AI Platform and Academy tracks accelerated campus placement ratios to <strong>88%</strong>, providing corporate recruiters with verifiable, cheat-proof coding profiles and live skill readiness heatmaps.
-            </p>
-          </div>
-        </div>
-
-        <div style="margin-top: 18px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between;">
-          <div style="font-size: 13px; font-weight: 700; color: var(--navy-900);">ACCREDITATION STANDARDS VERIFIED:</div>
-          <div style="font-size: 12.5px; color: var(--navy-700); font-weight: 600;">NAAC A++ Institutional Alignment &bull; NBA Tier-I / Tier-II Outcome Mapping &bull; ISO 27001 Data Security</div>
-        </div>
-      </div>
-
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Key Scale Metrics &amp; Proven Milestones</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 09</span>
-          <span class="footer-page-pill">09 / 10</span>
-        </div>
-      </footer>
-    </article>
-
-    <!-- SLIDE 10: STRATEGIC ALLIANCES & CLIENT TRUST (8 REAL CLIENTS ONLY) -->
-    <article class="sheet" id="slide-10" data-page="10">
-      <header class="sheet-header">
-        <div class="header-left">
-          <div class="accent-bars">
-            <div class="accent-bar"></div>
-            <div class="accent-bar short"></div>
-          </div>
-          <h2 class="header-title">STRATEGIC ALLIANCES &amp; <span class="grad">CLIENT TRUST</span></h2>
-        </div>
-        <div class="header-logo">
-          <img src="profile_assets/stalightlogo.png" alt="Stalight Logo">
-          <div class="header-logo-text">
-            <div class="header-logo-name">STALIGHT&reg;</div>
-            <div class="header-logo-sub">TECHNOLOGIES</div>
-          </div>
-        </div>
-      </header>
-
-      <div class="sheet-content">
-        <div class="clients-grid">
-          <!-- Client 1: AMC Institutions -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/amclogo.png" alt="AMC Institutions">
-            </div>
-            <div class="client-name">AMC Institutions</div>
-            <div class="client-type">Premier Engineering Campus</div>
-            <p class="client-desc">Campus ERP deployment and automated placement assessment platform for over 6,000+ students.</p>
-          </div>
-
-          <!-- Client 2: City Engineering College -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/cityenginerring.jpg" alt="City Engineering College">
-            </div>
-            <div class="client-name">City Engineering College</div>
-            <div class="client-type">Autonomous Technical College</div>
-            <p class="client-desc">Outcome-based education tracking, timetable automation, and digital faculty gradebooks.</p>
-          </div>
-
-          <!-- Client 3: Tontadarya College of Engineering -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/tontadarya.gif" alt="Tontadarya College of Engineering">
-            </div>
-            <div class="client-name">TCE Hubballi-Gadag</div>
-            <div class="client-type">Campus ERP Anchor Partner</div>
-            <p class="client-desc">Long-standing institutional partnership with 100% digital fee collections and biometric attendance.</p>
-          </div>
-
-          <!-- Client 4: Dwi Nethra Eye Hospital -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/dwinethra.jpg" alt="Dwi Nethra Eye Hospital">
-            </div>
-            <div class="client-name">Dwi Nethra Eye Hospital</div>
-            <div class="client-type">Enterprise Healthcare Client</div>
-            <p class="client-desc">Custom clinical records management, patient appointment automation, and tele-consultation platform.</p>
-          </div>
-
-          <!-- Client 5: Gleamator Technologies -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/gleamatorlogo.jpg" alt="Gleamator Technologies">
-            </div>
-            <div class="client-name">Gleamator Technologies</div>
-            <div class="client-type">Software &amp; Digital Solutions</div>
-            <p class="client-desc">Cloud-native SaaS re-engineering, high-throughput microservices APIs, and technical consulting.</p>
-          </div>
-
-          <!-- Client 6: Vyomaa Media -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/vyomaa.png" alt="Vyomaa Media">
-            </div>
-            <div class="client-name">Vyomaa Media Network</div>
-            <div class="client-type">Digital Media &amp; Cloud Network</div>
-            <p class="client-desc">High-velocity streaming delivery, edge content caching, and scalable brand campaign infrastructure.</p>
-          </div>
-
-          <!-- Client 7: Surya Enterprises -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/surya.png" alt="Surya Enterprises">
-            </div>
-            <div class="client-name">Surya Enterprises</div>
-            <div class="client-type">Engineering &amp; Manufacturing</div>
-            <p class="client-desc">Enterprise operations management, supply chain tracking ledgers, and automated reporting systems.</p>
-          </div>
-
-          <!-- Client 8: Eduforcareer -->
-          <div class="client-card">
-            <div class="client-logo-box">
-              <img src="profile_assets/eduforcarrier.png" alt="Eduforcareer">
-            </div>
-            <div class="client-name">Eduforcareer</div>
-            <div class="client-type">Workforce Acceleration Partner</div>
-            <p class="client-desc">Joint technical bootcamp programs, placement drive enablement, and corporate talent pipelines.</p>
-          </div>
-        </div>
-
-        
-      </div>
-
-      <footer class="sheet-footer">
-        <div class="footer-left">
-          <span class="footer-confidential">&bull; STALIGHT TECHNOLOGIES PVT. LTD.</span>
-          <span>Client Trust &amp; Strategic Partners</span>
-        </div>
-        <div class="footer-center">contact@stalight.in &bull; www.stalight.in</div>
-        <div class="footer-right">
-          <span>PAGE 10</span>
-          <span class="footer-page-pill">10 / 10</span>
-        </div>
-      </footer>
+      <div class="page-ribbon">12</div>
     </article>
 
   </main>
 
   <script>
     (function () {
-      var sheets = Array.prototype.slice.call(document.querySelectorAll('.sheet'));
-      var total = sheets.length;
-      var currentIndex = 0;
-      var counter = document.getElementById('pageCounter');
+      const sheets = Array.from(document.querySelectorAll('.sheet'));
+      const total = sheets.length;
+      let current = 1;
+      let viewAll = false;
 
-      function updateCounter(idx) {
-        currentIndex = idx;
-        if (counter) {
-          counter.textContent = 'Page ' + (idx + 1) + ' of ' + total;
-        }
-      }
+      const counter = document.getElementById('page-counter');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnNext = document.getElementById('btn-next');
+      const btnViewAll = document.getElementById('btn-view-all');
+      const btnPrint = document.getElementById('btn-print');
 
-      function scrollToSheet(idx) {
-        if (idx >= 0 && idx < total) {
-          sheets[idx].scrollIntoView({ behavior: 'smooth', block: 'start' });
-          updateCounter(idx);
-        }
-      }
-
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            var page = parseInt(entry.target.getAttribute('data-page'), 10) - 1;
-            if (!isNaN(page)) {
-              updateCounter(page);
-            }
-          }
+      function render() {
+        sheets.forEach((sheet, idx) => {
+          sheet.style.display = (viewAll || idx + 1 === current) ? 'flex' : 'none';
         });
-      }, { threshold: 0.55 });
+        const pageNum = current - 1;
+        counter.textContent = (pageNum === 0 ? 'Cover' : String(pageNum).padStart(2, '0')) + ' / ' + String(total - 1).padStart(2, '0');
+        btnViewAll.textContent = viewAll ? 'Single Page' : 'View All';
+      }
 
-      sheets.forEach(function (sheet) {
-        observer.observe(sheet);
+      btnPrev.addEventListener('click', () => {
+        if (viewAll) viewAll = false;
+        current = Math.max(1, current - 1);
+        render();
       });
 
-      document.getElementById('btnPrev').addEventListener('click', function () {
-        if (currentIndex > 0) {
-          scrollToSheet(currentIndex - 1);
-        }
+      btnNext.addEventListener('click', () => {
+        if (viewAll) viewAll = false;
+        current = Math.min(total, current + 1);
+        render();
       });
 
-      document.getElementById('btnNext').addEventListener('click', function () {
-        if (currentIndex < total - 1) {
-          scrollToSheet(currentIndex + 1);
-        }
+      btnViewAll.addEventListener('click', () => {
+        viewAll = !viewAll;
+        render();
       });
 
-      document.getElementById('btnPrint').addEventListener('click', function () {
-        window.print();
+      btnPrint.addEventListener('click', () => {
+        const prevViewAll = viewAll;
+        viewAll = true;
+        render();
+        setTimeout(() => {
+          window.print();
+          viewAll = prevViewAll;
+          render();
+        }, 250);
       });
 
-      document.getElementById('btnOverview').addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-
-      document.addEventListener('keydown', function (e) {
+      document.addEventListener('keydown', (e) => {
+        if (viewAll) return;
         if (e.key === 'ArrowRight' || e.key === 'PageDown') {
-          if (currentIndex < total - 1) scrollToSheet(currentIndex + 1);
+          current = Math.min(total, current + 1);
+          render();
         } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
-          if (currentIndex > 0) scrollToSheet(currentIndex - 1);
+          current = Math.max(1, current - 1);
+          render();
+        } else if (e.key === 'Home') {
+          current = 1;
+          render();
+        } else if (e.key === 'End') {
+          current = total;
+          render();
         }
       });
+
+      window.addEventListener('beforeprint', () => {
+        viewAll = true;
+        render();
+      });
+
+      render();
     })();
   </script>
 </body>
