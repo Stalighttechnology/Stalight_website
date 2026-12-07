@@ -1590,6 +1590,32 @@
     }
 
     /* -----------------------------------------------------------------
+       MOBILE TOOLBAR FIT (SLIDES SCALE PROPORTIONALLY VIA JS)
+    ----------------------------------------------------------------- */
+    @media screen and (max-width: 767px) {
+      .deck-container {
+        padding: 12px 10px 92px 10px;
+        gap: 16px;
+      }
+      .deck-toolbar {
+        bottom: 12px;
+        max-width: calc(100vw - 20px);
+        padding: 6px 10px;
+        gap: 6px;
+        overflow-x: auto;
+      }
+      .deck-btn {
+        padding: 6px 10px;
+        font-size: 11.5px;
+        white-space: nowrap;
+      }
+      .page-counter {
+        font-size: 11.5px;
+        padding: 0 4px;
+      }
+    }
+
+    /* -----------------------------------------------------------------
        PRINT MEDIA QUERY (EXACT A4 LANDSCAPE)
     ----------------------------------------------------------------- */
     @media print {
@@ -2767,6 +2793,20 @@
       const btnViewAll = document.getElementById('btn-view-all');
       const btnPrint = document.getElementById('btn-print');
 
+      function fitSlides() {
+        const scale = Math.min(1, (window.innerWidth - 20) / 1414);
+        sheets.forEach((sheet) => {
+          if (scale < 1) {
+            sheet.style.transform = 'scale(' + scale + ')';
+            sheet.style.transformOrigin = 'top center';
+            sheet.style.marginBottom = -(1000 * (1 - scale)) + 'px';
+          } else {
+            sheet.style.transform = 'none';
+            sheet.style.marginBottom = '0px';
+          }
+        });
+      }
+
       function render() {
         sheets.forEach((sheet, idx) => {
           sheet.style.display = (viewAll || idx + 1 === current) ? 'flex' : 'none';
@@ -2774,7 +2814,10 @@
         const pageNum = current - 1;
         counter.textContent = (pageNum === 0 ? 'Cover' : String(pageNum).padStart(2, '0')) + ' / ' + String(total - 1).padStart(2, '0');
         btnViewAll.textContent = viewAll ? 'Single Page' : 'View All';
+        fitSlides();
       }
+
+      window.addEventListener('resize', fitSlides);
 
       btnPrev.addEventListener('click', () => {
         if (viewAll) viewAll = false;
